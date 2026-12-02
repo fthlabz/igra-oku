@@ -300,10 +300,10 @@ body:before{content:"";position:fixed;z-index:0;pointer-events:none;left:0;right
         document.getElementById("anaKapsayici").style.display="block";
         document.getElementById("detayGorunum").style.display="none";
         document.getElementById("icerikAlani").innerHTML='<div class="loader-container">Ayet aranıyor…</div>';
-        const m=girdi.match(/^(\\d+)[.:\\s]+(\\d+)$/)||girdi.match(/^(.+?)\\s+(\\d+)$/);
+        const m=girdi.match(/^(\d+)[.:\s]+(\d+)$/)||girdi.match(/^(.+?)\s+(\d+)$/);
         if(m){
-            let no=/^\\d+$/.test(m[1])?Number(m[1]):null;
-            if(!no){const q=m[1].normalize("NFD").replace(/[\\u0300-\\u036f]/g,"");no=TURKCE_SURELER.findIndex(x=>x.toLocaleLowerCase("tr").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"")===q)+1;}
+            let no=/^\d+$/.test(m[1])?Number(m[1]):null;
+            if(!no){const q=m[1].normalize("NFD").replace(/[\u0300-\u036f]/g,"");no=TURKCE_SURELER.findIndex(x=>x.toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g,"")===q)+1;}
             if(no>0&&no<=114){await tamAyetAra(no,Number(m[2]));return;}
         }
         document.getElementById("icerikAlani").innerHTML='<div class="welcome-note">Ayet aramak için sure ve ayet numarasını yazın. Örnek: Fatiha 2 veya 2:255.</div>';
