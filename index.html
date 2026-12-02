@@ -186,6 +186,11 @@
         const joined=ar.map((a,i)=>({number:a.number,numberInSurah:a.numberInSurah,arabic:a.text,meal:(tr[i]&&tr[i].text)||"",surahNo:no,surahName:(tumSureler.find(x=>x.number===no)||{}).name_tr||pair[1].data.name}));
         localStorage.setItem(cacheKey,JSON.stringify(joined));return joined;
     }
+    async function tamAyetAra(sureNo,ayetNo){
+        const alan=document.getElementById("icerikAlani");
+        try{aktifTamSure=sureNo;tamSureAyatlari=await tamSureVerisiniGetir(sureNo);if(ayetNo<1||ayetNo>tamSureAyatlari.length)throw Error("Ayet numarası geçersiz");okumaBaslangici=Math.floor((ayetNo-1)/50)*50;tamOkuyucuCiz();const cards=alan.querySelectorAll(".ayet-karti");const card=cards[ayetNo-okumaBaslangici-1];if(card)card.scrollIntoView({behavior:"smooth",block:"center"});}
+        catch(e){alan.innerHTML='<div class="welcome-note">Bu sure veya ayet bulunamadı.</div>';}
+    }
     async function tamSureOku(no){
         const alan=document.getElementById("icerikAlani");alan.innerHTML='<div class="loader-container">Sure yükleniyor…</div>';
         try{aktifTamSure=no;tamSureAyatlari=await tamSureVerisiniGetir(no);okumaBaslangici=0;tamOkuyucuCiz();document.getElementById("surelerPaneli").hidden=false;window.scrollTo(0,0);}
@@ -268,11 +273,18 @@
         if (matchIsim) { sureNo = matchIsim[1]; ayetNo = matchIsim[2]; }
 
         if (sureNo && ayetNo) {
-            let dosyaAdi = dosyaBul(sureNo, ayetNo);
-            if (dosyaAdi) {
-                await tekAyetGetir(dosyaAdi, ayetNo);
+            let sureNoNumeric = /^\\d+$/.test(sureNo) ? Number(sureNo) : null;
+            if (!sureNoNumeric && tumSureler.length) {
+                const normalized = sureNo.toLocaleLowerCase("tr");
+                const found = tumSureler.find(x => (x.name_tr || "").toLocaleLowerCase("tr") === normalized || (x.name_tr || "").toLocaleLowerCase("tr").includes(normalized));
+                if (found) sureNoNumeric = found.number;
+            }
+            if (!sureNoNumeric && sureNo === "bakara") sureNoNumeric = 2;
+            if (!sureNoNumeric && sureNo === "fatiha") sureNoNumeric = 1;
+            if (sureNoNumeric) {
+                await tamAyetAra(sureNoNumeric, Number(ayetNo));
             } else {
-                document.getElementById("icerikAlani").innerHTML = `<div style="text-align:center; color:red; margin-top:30px;">Bu ayet aralığı henüz sisteme eklenmemiş.</div>`;
+                document.getElementById("icerikAlani").innerHTML = '<div class="welcome-note">Sure adı bulunamadı. Sure numarasıyla da arayabilirsiniz.</div>';
             }
         } else {
             if (aktifSureVerisi.length > 0) {
