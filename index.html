@@ -405,39 +405,28 @@
             html += `</div></div>`;
         }
 
-        const baslikHaritası = {
-            "3_morfolojik_ve_sentaktik_cozumleme": "Morfolojik ve Sentaktik Çözümleme",
-            "4_kiraat_farkliliklari": "Kıraat Farklılıkları",
-            "5_etimolojik_cozumleme_ve_cahiliye_referanslari": "Etimolojik Çözümleme",
-            "6_kuran_ici_kavram_agi": "Kur'an İçi Kavram Ağı",
-            "7_esbab_i_nuzul_ve_tarihsel_baglam": "İniş Sebebi ve Bağlam",
-            "8_siyak_ve_sibak_baglam": "Siyak ve Sibak",
-            "9_belagat_ve_edebi_nazim": "Belâgat ve Edebi Nazım",
-            "10_fonetik_ve_akustik_analiz": "Fonetik ve Akustik Analiz",
-            "11_tematik_capraz_okuma": "Tematik Çapraz Okuma",
-            "12_klasik_tefsir_perspektifi": "Klasik Tefsir Perspektifi",
-            "13_ontolojik_ve_metafizik_okuma": "Ontolojik Metafizik Okuma",
-            "14_hukuki_ve_ahlaki_cikarimlar": "Hukuki ve Ahlaki Çıkarımlar",
-        };
-
-        for (let key in baslikHaritası) {
-            if (model[key]) {
-                let icerik = "";
-                mevcutAnalizMetni += `${baslikHaritası[key]}... `;
-
-                if(typeof model[key] === 'object' && key === "8_siyak_ve_sibak_baglam") {
-                    icerik = `<strong>Analiz:</strong> ${model[key].baglam_analizi || ''}`;
-                    mevcutAnalizMetni += `${model[key].baglam_analizi}. `;
-                } else {
-                    icerik = model[key];
-                    mevcutAnalizMetni += `${model[key]}. `;
-                }
-
-                html += `
-                <div class="madde-kutu">
-                    <div class="madde-baslik">${baslikHaritası[key]}</div>
-                    <div class="madde-icerik">${icerik}</div>
-                </div>`;
+        const baslikHaritasi = [
+            ["3_morfolojik_ve_nahiv_analizi","3_morfolojik_ve_sentaktik_cozumleme","3. Morfolojik (Sarf) ve Nahiv (Sentaktik) Analizi"],
+            ["4_etimoloji_ve_cahiliye_kullanimi","5_etimolojik_cozumleme_ve_cahiliye_referanslari","4. Etimoloji ve Câhiliye Dönemi Kullanımı"],
+            ["5_kuran_ici_kok_ve_kavram_agi","6_kuran_ici_kavram_agi","5. Kur’an İçi Kök ve Kavram Ağı"],
+            ["6_nuzul_kronolojisi",null,"6. Nüzul Kronolojisi (İniş Sırasına Göre Kavram Analizi)"],
+            ["7_esbab_i_nuzul_ve_tarihsel_baglam","7_esbab_i_nuzul_ve_tarihsel_baglam","7. Esbâb-ı Nüzûl ve Tarihsel Bağlam"],
+            ["8_siyak_ve_sibak","8_siyak_ve_sibak_baglam","8. Siyak ve Sibak (Bağlam Analizi)"],
+            ["9_kuranin_kuranla_tefsiri","11_tematik_capraz_okuma","9. Kur’an’ın Kur’an’la Tefsiri (Tematik Çapraz Okuma)"],
+            ["10_belagat_ve_edebi_analiz","9_belagat_ve_edebi_nazim","10. Belâgat ve Edebî Analiz"],
+            ["11_ontolojik_ahlaki_ve_hukuki_cikarimlar","13_ontolojik_ve_metafizik_okuma","11. Ontolojik, Ahlaki ve Hukuki Çıkarımlar"],
+            ["12_isari_ve_tasavvufi_yorum",null,"12. İşârî ve Tasavvufi Yorum (Ledünni Mana)"]
+        ];
+        for (const item of baslikHaritasi) {
+            const yeniKey = item[0], eskiKey = item[1], baslik = item[2];
+            let icerik = model[yeniKey] || (eskiKey ? model[eskiKey] : "");
+            if (yeniKey === "11_ontolojik_ahlaki_ve_hukuki_cikarimlar" && !icerik) {
+                icerik = [model["13_ontolojik_ve_metafizik_okuma"],model["14_hukuki_ve_ahlaki_cikarimlar"]].filter(Boolean).join("\n\n");
+            }
+            if (icerik && (typeof icerik !== "string" || icerik.trim())) {
+                if (typeof icerik === "object") icerik = Object.values(icerik).filter(Boolean).join("\n");
+                html += '<div class="madde-kutu"><div class="madde-baslik">' + baslik + '</div><div class="madde-icerik">' + icerik + '</div></div>';
+                mevcutAnalizMetni += baslik + '. ' + icerik + '. ';
             }
         }
 
