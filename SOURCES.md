@@ -17,3 +17,13 @@ Uygulama çalışma sırasında kaynak depoya API isteği göndermez; kendi depo
 ## Araştırma içeriği
 
 Ayet analizleri, Arapça metin ve mealden ayrı olarak kaynaklandırılacak. Nüzul sebebi, kronoloji, etimoloji ve tasavvufi yorum gibi alanlarda kaynak desteği olmayan iddialar kesin bilgi olarak yazılmayacaktır.
+
+## Medine Mushafı – Hafs Smart (ayet düzeyinde görüntüleme)
+
+- Kaynak: King Fahd Glorious Quran Printing Complex verisini temel alan KFGQPC veri deposu.
+- Veri dosyası: `hafs-smart/data/hafs_smart_v8.json` (sure/ayet numarası ve `aya_text` alanları).
+- Yazı tipi: `hafs-smart/font/hafssmart.8.woff2` (KFGQPC Hafs Smart v8).
+- Bu font, ayet düzeyinde metin gösterimi içindir; tam Mushaf sayfa düzeni değildir.
+- Uygulama fontu sabitlenmiş kaynak sürümünden CDN üzerinden yükler. Font yüklenemezse ayet JSON’undaki Unicode yedek metin gösterilir.
+- Kaynak depo: https://github.com/ibnhazm/KFGQPC
+- Asıl kurum: https://qurancomplex.gov.sa/en/techquran/dev/
