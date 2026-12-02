@@ -8,9 +8,9 @@
 <style>
 :root{--gold:#d9b86d;--gold2:#f0d99b;--ink:#080807;--panel:rgba(10,10,9,.88);--line:rgba(215,183,112,.48);--muted:#c8b98f}
 *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#080807;color:#f4edda;font-family:Georgia,'Times New Roman',serif}body{min-height:100dvh;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;z-index:-2;background:linear-gradient(rgba(0,0,0,.42),rgba(0,0,0,.72)),url("https://commons.wikimedia.org/wiki/Special:Redirect/file/Kiswah.jpg?width=1200") center center/cover no-repeat}
-body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.25),transparent 35%,transparent 65%,rgba(0,0,0,.25))}
-#app{min-height:100dvh;max-width:760px;margin:auto;padding:calc(env(safe-area-inset-top) + 20px) 20px calc(env(safe-area-inset-bottom) + 26px)}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(rgba(0,0,0,.42),rgba(0,0,0,.72)),url("https://commons.wikimedia.org/wiki/Special:Redirect/file/Kiswah.jpg?width=1200") center center/cover no-repeat}
+body:after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.25),transparent 35%,transparent 65%,rgba(0,0,0,.25))}
+#app{position:relative;z-index:1;min-height:100dvh;max-width:760px;margin:auto;padding:calc(env(safe-area-inset-top) + 20px) 20px calc(env(safe-area-inset-bottom) + 26px)}
 .home{min-height:calc(100dvh - 50px);display:flex;flex-direction:column;justify-content:center;gap:20px}
 .kiswah-band{display:none}
 .search-panel{border:1px solid var(--line);border-radius:24px;background:rgba(8,8,7,.68);backdrop-filter:blur(16px);padding:18px 16px;box-shadow:0 15px 45px #0008}
