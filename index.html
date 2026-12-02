@@ -6,6 +6,13 @@
     <title>İkra Oku - Premium Kur'an Okuyucu</title>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
     <style>
+        @font-face {
+            font-family: "hafssmart8";
+            src: url("https://cdn.jsdelivr.net/gh/ibnhazm/KFGQPC@25f2f8886d6ad0b47190f252d9d7fb1e296f3231/hafs-smart/font/hafssmart.8.woff2") format("woff2");
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+        }
         *, *::before, *::after { box-sizing: border-box; }
 
         :root {
@@ -79,7 +86,8 @@
             margin-bottom: 15px; color: var(--accent-color); font-weight: bold;
         }
 
-        .arapca-metin { font-size: 1.6em; text-align: right; margin-bottom: 15px; direction: rtl; line-height: 1.8; color: #fff;}
+        .arapca-metin { font-size: 1.75em; text-align: right; margin-bottom: 15px; direction: rtl; line-height: 2.05; color: #fff; overflow-wrap: anywhere; }
+        .arapca-metin .kfgqpc { font-family: "hafssmart8", serif; font-weight: 400; font-feature-settings: normal; }
         .meal-metin { font-size: 1.1em; color: var(--text-primary); }
 
         /* Yeni: Profesyonel Detay Butonu (Kart İçi) */
@@ -194,7 +202,27 @@
     const username = "fthlabz"; 
     const repo = "igra-oku";
     let aktifSureVerisi = []; 
-    let mevcutAnalizMetni = ""; 
+    let mevcutAnalizMetni = "";
+    let kfgqpcFontReady = false;
+    let aktifAyetNo = null;
+
+    // KFGQPC Hafs Smart yazı tipini yükle; yüklenemezse Unicode yedek metin gösterilir.
+    if (document.fonts && document.fonts.load) {
+        document.fonts.load('16px "hafssmart8"').then(function(fonts) {
+            if (fonts && fonts.length > 0) {
+                kfgqpcFontReady = true;
+                if (aktifSureVerisi.length) ekranaCiz(aktifSureVerisi);
+                if (aktifAyetNo !== null && document.getElementById("detayGorunum").style.display !== "none") detayGoster(aktifAyetNo);
+            }
+        }).catch(function() {});
+    }
+
+    function arapcaMetniHTML(orijinal) {
+        if (kfgqpcFontReady && orijinal.arapca_kfgqpc) {
+            return '<span class="kfgqpc">' + orijinal.arapca_kfgqpc + '</span>';
+        }
+        return orijinal.arapca_yedek || orijinal.arapca || "";
+    } 
 
     // --- YENİLEME / GÜNCELLEME ---
     function verileriGuncelle() {
@@ -349,7 +377,7 @@
                         <span>${ayet.sure_adi} Suresi, ${ayet.ayet_no}. Ayet</span>
                         <button class="icon-btn" onclick="event.stopPropagation(); kisaSesliOku('${okunacakMetin}')" title="Sadece Meali Dinle">🔊</button>
                     </div>
-                    <div class="arapca-metin">${orijinal.arapca}</div>
+                    <div class="arapca-metin">${arapcaMetniHTML(orijinal)}</div>
                     <div class="meal-metin">${orijinal.meal_diyanet}</div>
                     
                     <div class="kart-aksiyon">
@@ -364,6 +392,7 @@
 
     // --- DETAY EKRANINI GÖSTER (RAM'DEN ÇAĞIRIR) ---
     function detayGoster(ayetNo) {
+        aktifAyetNo = ayetNo;
         const ayet = aktifSureVerisi.find(a => a.ayet_no == ayetNo);
         if(!ayet) return;
 
@@ -386,7 +415,7 @@
             </button>
 
             <div class="madde-kutu" style="background:var(--surface-color); border:1px solid var(--border-color);">
-                <div class="arapca-metin">${model["1_orijinal_metin_ve_meal"].arapca}</div>
+                <div class="arapca-metin">${arapcaMetniHTML(model["1_orijinal_metin_ve_meal"])}</div>
                 <div class="meal-metin" style="text-align:center; font-style:italic;">"${model["1_orijinal_metin_ve_meal"].meal_diyanet}"</div>
             </div>
         `;
