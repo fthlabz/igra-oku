@@ -281,7 +281,6 @@
         if (sureVerisi) {
             sureVerisi = JSON.parse(sureVerisi);
         } else {
-            const token = getGitHubToken();
             const url = `./${dosyaAdi}.json`;
             try {
                 const response = await fetch(url);
