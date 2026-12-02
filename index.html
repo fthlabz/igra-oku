@@ -159,6 +159,7 @@
                 <option value="bakara_1_50">2. Bakara Suresi (1-50. Ayetler)</option>
             <option value="bakara_51_100">3. Bakara Suresi (51-100. Ayetler)</option>
         <option value="bakara_101_150">4. Bakara Suresi (101-150. Ayetler)</option>
+                <option value="bakara_151_200">5. Bakara Suresi (151-200. Ayetler)</option>
             </select>
         </div>
 
@@ -281,9 +282,9 @@
             sureVerisi = JSON.parse(sureVerisi);
         } else {
             const token = getGitHubToken();
-            const url = `https://api.github.com/repos/${username}/${repo}/contents/${dosyaAdi}.json`;
+            const url = `./${dosyaAdi}.json`;
             try {
-                const response = await fetch(url, { method: "GET", headers: { "Authorization": `token ${token}`, "Accept": "application/vnd.github.v3.raw" }});
+                const response = await fetch(url);
                 if (!response.ok) throw new Error();
                 sureVerisi = await response.json();
                 localStorage.setItem(`sure_${dosyaAdi}`, JSON.stringify(sureVerisi));
@@ -321,10 +322,10 @@
 
         const token = getGitHubToken();
         if (!token) { icerikAlani.innerHTML = "Güvenlik Hatası!"; return; }
-        const url = `https://api.github.com/repos/${username}/${repo}/contents/${dosyaAdi}.json`;
+        const url = `./${dosyaAdi}.json`;
 
         try {
-            const response = await fetch(url, { method: "GET", headers: { "Authorization": `token ${token}`, "Accept": "application/vnd.github.v3.raw" }});
+            const response = await fetch(url);
             if (!response.ok) throw new Error(`HTTP ${response.status}`);
             aktifSureVerisi = await response.json();
             localStorage.setItem(`sure_${dosyaAdi}`, JSON.stringify(aktifSureVerisi));
