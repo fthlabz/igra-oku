@@ -273,7 +273,7 @@
         if (matchIsim) { sureNo = matchIsim[1]; ayetNo = matchIsim[2]; }
 
         if (sureNo && ayetNo) {
-            let sureNoNumeric = /^\\d+$/.test(sureNo) ? Number(sureNo) : null;
+            let sureNoNumeric = /^\d+$/.test(sureNo) ? Number(sureNo) : null;
             if (!sureNoNumeric && tumSureler.length) {
                 const normalized = sureNo.toLocaleLowerCase("tr");
                 const found = tumSureler.find(x => (x.name_tr || "").toLocaleLowerCase("tr") === normalized || (x.name_tr || "").toLocaleLowerCase("tr").includes(normalized));
