@@ -2,14 +2,17 @@
 
 ## Bakara 151–200
 
-- Arapça metin: Damarcreative/QuranAPI, `surah/2/arabic.json`
-  https://github.com/Damarcreative/QuranAPI/blob/main/surah/2/arabic.json
-- Türkçe meal: Damarcreative/QuranAPI, `surah/2/tr-diyanet.json`
+- Arapça metin: Tanzil Quran Text'in Simple (İmlaî) yazımı; GitHub aynası: tezcane/data-quran, `ayah-text/simple.json`.
+  https://github.com/tezcane/data-quran/blob/master/ayah-text/simple.json
+- Kaynak depo açıklamasına göre Simple metin Tanzil'den alınmıştır; ayet metinleri değiştirilmeden kullanılmıştır.
+- Tanzil metinleri için kaynak ve lisans bilgisi: https://tanzil.net/docs/terms
+- Gerekli atıf: Tanzil Quran Text — Copyright © 2007–2024 Tanzil Project; Creative Commons Attribution 3.0 (CC BY 3.0). Kaynak bildirimi bu dosyada korunur.
+- Türkçe meal: Damarcreative/QuranAPI, `surah/2/tr-diyanet.json`.
   https://github.com/Damarcreative/QuranAPI/blob/main/surah/2/tr-diyanet.json
 
-Bu iki dosyadan yalnızca Bakara 151–200 ayetleri alınarak `bakara_151_200.json` içine yerel veri olarak kaydedilmiştir. Uygulama çalışma sırasında bu kaynağa API isteği göndermez; kendi deposundaki JSON dosyasını okur.
+Arapça metin, önceki 1–50 ayet dosyasında kullanılan modern/İmlaî yazım ailesiyle uyumlu Simple yazımından alınmıştır. Uthmani yazımdaki küçük üst simge harfler ve özel Mushaf işaretleri bu dosyaya karıştırılmamıştır. Kaynak metin elle harekelenmemiş veya elle düzeltilmemiştir.
 
-Kaynak deponun yazılım lisansı MIT olarak belirtilmiştir. Ancak bu, Diyanet meal metninin telif/yeniden dağıtım izninin ayrıca doğrulandığı anlamına gelmez. Bu nedenle mealin yeniden dağıtım koşulları ayrıca kontrol edilmelidir.
+Uygulama çalışma sırasında kaynak depoya API isteği göndermez; kendi deposundaki JSON dosyasını okur.
 
 ## Araştırma içeriği
 
