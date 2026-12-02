@@ -7,7 +7,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
-        "meal_diyanet": "Rahmân ve Rahîm olan Allah’ın adıyla."
+        "meal_diyanet": "Rahmân ve Rahîm olan Allah’ın adıyla.",
+        "arapca_kfgqpc": "‏ ‏‏ ‏‏‏‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "بسم الله الرحمن الرحيم",
+        "arapca_yedek": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ"
       },
       "2_lafzi_ceviri": {
         "بِسْمِ": "adıyla",
@@ -41,7 +44,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
-        "meal_diyanet": "Hamd (övme ve övülme), âlemlerin Rabbi Allah'a mahsustur."
+        "meal_diyanet": "Hamd (övme ve övülme), âlemlerin Rabbi Allah'a mahsustur.",
+        "arapca_kfgqpc": "‏‏‏‏ ‏ ‏‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "الحمد لله رب العالمين",
+        "arapca_yedek": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ"
       },
       "2_lafzi_ceviri": {
         "الْحَمْدُ": "Bütün övgüler / hamd",
@@ -75,7 +81,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "الرَّحْمَٰنِ الرَّحِيمِ",
-        "meal_diyanet": "O, Rahmân’dır ve Rahîm’dir."
+        "meal_diyanet": "O, Rahmân’dır ve Rahîm’dir.",
+        "arapca_kfgqpc": "‏‏‏‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "الرحمن الرحيم",
+        "arapca_yedek": "الرَّحْمَٰنِ الرَّحِيمِ"
       },
       "2_lafzi_ceviri": {
         "الرَّحْمَٰنِ": "Rahman olan (özünde merhametli, merhameti her şeyi kuşatan)",
@@ -107,7 +116,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "مَالِكِ يَوْمِ الدِّينِ",
-        "meal_diyanet": "Din (hesap ve ceza) gününün mâlikidir (sahibidir)."
+        "meal_diyanet": "Din (hesap ve ceza) gününün mâlikidir (sahibidir).",
+        "arapca_kfgqpc": "‏‏‏ ‏‏‏ ‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "مالك يوم الدين",
+        "arapca_yedek": "مَالِكِ يَوْمِ الدِّينِ"
       },
       "2_lafzi_ceviri": {
         "مَالِكِ": "Sahibidir / mutlak hâkimidir",
@@ -140,7 +152,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
-        "meal_diyanet": "(Rabbimiz!) Ancak sana kulluk ederiz ve yalnız senden yardım dileriz."
+        "meal_diyanet": "(Rabbimiz!) Ancak sana kulluk ederiz ve yalnız senden yardım dileriz.",
+        "arapca_kfgqpc": "‏‏‏‏ ‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "إياك نعبد وإياك نستعين",
+        "arapca_yedek": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ"
       },
       "2_lafzi_ceviri": {
         "إِيَّاكَ": "Yalnızca sana",
@@ -174,7 +189,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
-        "meal_diyanet": "Bizi dosdoğru yola ilet."
+        "meal_diyanet": "Bizi dosdoğru yola ilet.",
+        "arapca_kfgqpc": "‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "اهدنا الصراط المستقيم",
+        "arapca_yedek": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ"
       },
       "2_lafzi_ceviri": {
         "اهْدِنَا": "Bizi ilet / yönlendir / rehberlik et",
@@ -207,7 +225,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
-        "meal_diyanet": "Kendilerine nimet verdiklerinin yoluna... Gazaba uğrayanların ve sapıkların (doğru yoldan sapanların) yoluna değil."
+        "meal_diyanet": "Kendilerine nimet verdiklerinin yoluna... Gazaba uğrayanların ve sapıkların (doğru yoldan sapanların) yoluna değil.",
+        "arapca_kfgqpc": "‏‏‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏‏ ‏‏‏‏‏ ‏‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "صراط الذين أنعمت عليهم غير المغضوب عليهم ولا الضالين",
+        "arapca_yedek": "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ"
       },
       "2_lafzi_ceviri": {
         "صِرَاطَ": "Yoluna",

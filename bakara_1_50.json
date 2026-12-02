@@ -7,7 +7,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "الم",
-        "meal_diyanet": "Elif Lâm Mîm."
+        "meal_diyanet": "Elif Lâm Mîm.",
+        "arapca_kfgqpc": "‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "الم",
+        "arapca_yedek": "الم"
       },
       "2_lafzi_ceviri": {
         "الم": "Elif, Lâm, Mîm (Arap alfabesinin hece harfleri)"
@@ -38,7 +41,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "ذَٰلِكَ الْكِتَابُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِلْمُتَّقِينَ",
-        "meal_diyanet": "Bu, kendisinde şüphe olmayan kitaptır. Allah’a karşı gelmekten sakınanlar (muttakiler) için yol göstericidir."
+        "meal_diyanet": "Bu, kendisinde şüphe olmayan kitaptır. Allah’a karşı gelmekten sakınanlar (muttakiler) için yol göstericidir.",
+        "arapca_kfgqpc": "‏‏‏ ‏‏‏‏‏ ‏ ‏‏‏ ‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "ذلك الكتاب لا ريب فيه هدى للمتقين",
+        "arapca_yedek": "ذَٰلِكَ الْكِتَابُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِلْمُتَّقِينَ"
       },
       "2_lafzi_ceviri": {
         "ذَٰلِكَ": "İşte bu/şu",
@@ -75,7 +81,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "الَّذِينَ يُؤْمِنُونَ بِالْغَيْبِ وَيُقِيمُونَ الصَّلَاةَ وَمِمَّا رَزَقْنَاهُمْ يُنْفِقُونَ",
-        "meal_diyanet": "Onlar gayba inanırlar, namazı dosdoğru kılarlar, kendilerine rızık olarak verdiğimizden de Allah yolunda harcarlar."
+        "meal_diyanet": "Onlar gayba inanırlar, namazı dosdoğru kılarlar, kendilerine rızık olarak verdiğimizden de Allah yolunda harcarlar.",
+        "arapca_kfgqpc": "‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏‏‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "الذين يؤمنون بالغيب ويقيمون الصلاة ومما رزقناهم ينفقون",
+        "arapca_yedek": "الَّذِينَ يُؤْمِنُونَ بِالْغَيْبِ وَيُقِيمُونَ الصَّلَاةَ وَمِمَّا رَزَقْنَاهُمْ يُنْفِقُونَ"
       },
       "2_lafzi_ceviri": {
         "الَّذِينَ": "O kimseler ki",
@@ -113,7 +122,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "وَالَّذِينَ يُؤْمِنُونَ بِمَا أُنْزِلَ إِلَيْكَ وَمَا أُنْزِلَ مِنْ قَبْلِكَ وَبِالْآخِرَةِ هُمْ يُوقِنُونَ",
-        "meal_diyanet": "Onlar sana indirilene de, senden önce indirilenlere de inanırlar. Ahirete de kesin olarak inanırlar."
+        "meal_diyanet": "Onlar sana indirilene de, senden önce indirilenlere de inanırlar. Ahirete de kesin olarak inanırlar.",
+        "arapca_kfgqpc": "‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏ ‏‏‏‏ ‏‏‏‏‏‏‏ ‏‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "والذين يؤمنون بما أنزل إليك وما أنزل من قبلك وبالآخرة هم يوقنون",
+        "arapca_yedek": "وَالَّذِينَ يُؤْمِنُونَ بِمَا أُنْزِلَ إِلَيْكَ وَمَا أُنْزِلَ مِنْ قَبْلِكَ وَبِالْآخِرَةِ هُمْ يُوقِنُونَ"
       },
       "2_lafzi_ceviri": {
         "وَالَّذِينَ": "Ve o kimseler ki",
@@ -153,7 +165,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "أُولَٰئِكَ عَلَىٰ هُدًى مِنْ رَبِّهِمْ ۖ وَأُولَٰئِكَ هُمُ الْمُفْلِحُونَ",
-        "meal_diyanet": "İşte onlar, Rablerinden (gelen) bir hidayet üzeredirler ve kurtuluşa erenler de ancak onlardır."
+        "meal_diyanet": "İşte onlar, Rablerinden (gelen) bir hidayet üzeredirler ve kurtuluşa erenler de ancak onlardır.",
+        "arapca_kfgqpc": "‏‏‏‏‏ ‏ ‏‏‏ ‏‏ ‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏ ‏‏‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "أولئك على هدى من ربهم وأولئك هم المفلحون",
+        "arapca_yedek": "أُولَٰئِكَ عَلَىٰ هُدًى مِنْ رَبِّهِمْ ۖ وَأُولَٰئِكَ هُمُ الْمُفْلِحُونَ"
       },
       "2_lafzi_ceviri": {
         "أُولَٰئِكَ": "İşte onlar",
@@ -190,7 +205,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "إِنَّ الَّذِينَ كَفَرُوا سَوَاءٌ عَلَيْهِمْ أَأَنْذَرْتَهُمْ أَمْ لَمْ تُنْذِرْهُمْ لَا يُؤْمِنُونَ",
-        "meal_diyanet": "Şüphesiz, inkâr edenleri uyarsan da uyarmasan da onlar için birdir; inanmazlar."
+        "meal_diyanet": "Şüphesiz, inkâr edenleri uyarsan da uyarmasan da onlar için birdir; inanmazlar.",
+        "arapca_kfgqpc": "‏‏ ‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏‏‏‏ ‏‏ ‏‏ ‏‏‏‏‏‏ ‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "إن الذين كفروا سواء عليهم أأنذرتهم أم لم تنذرهم لا يؤمنون",
+        "arapca_yedek": "إِنَّ الَّذِينَ كَفَرُوا سَوَاءٌ عَلَيْهِمْ أَأَنْذَرْتَهُمْ أَمْ لَمْ تُنْذِرْهُمْ لَا يُؤْمِنُونَ"
       },
       "2_lafzi_ceviri": {
         "إِنَّ": "Şüphesiz",
@@ -229,7 +247,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "خَتَمَ اللَّهُ عَلَىٰ قُلُوبِهِمْ وَعَلَىٰ سَمْعِهِمْ ۖ وَعَلَىٰ أَبْصَارِهِمْ غِشَاوَةٌ ۖ وَلَهُمْ عَذَابٌ عَظِيمٌ",
-        "meal_diyanet": "Allah onların kalplerini ve kulaklarını mühürlemiştir. Gözlerinin üzerinde de bir perde vardır. Onlar için büyük bir azap vardır."
+        "meal_diyanet": "Allah onların kalplerini ve kulaklarını mühürlemiştir. Gözlerinin üzerinde de bir perde vardır. Onlar için büyük bir azap vardır.",
+        "arapca_kfgqpc": "‏‏‏ ‏‏ ‏ ‏‏‏‏‏‏ ‏‏ ‏‏‏‏‏‏ ‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏ ‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "ختم الله على قلوبهم وعلى سمعهم وعلى أبصارهم غشاوة ولهم عذاب عظيم",
+        "arapca_yedek": "خَتَمَ اللَّهُ عَلَىٰ قُلُوبِهِمْ وَعَلَىٰ سَمْعِهِمْ ۖ وَعَلَىٰ أَبْصَارِهِمْ غِشَاوَةٌ ۖ وَلَهُمْ عَذَابٌ عَظِيمٌ"
       },
       "2_lafzi_ceviri": {
         "خَتَمَ": "Mühürledi / kapattı",
@@ -267,7 +288,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "وَمِنَ النَّاسِ مَنْ يَقُولُ آمَنَّا بِاللَّهِ وَبِالْيَوْمِ الْآخِرِ وَمَا هُمْ بِمُؤْمِنِينَ",
-        "meal_diyanet": "İnsanlardan bazıları da vardır ki, inanmadıkları hâlde “Allah’a ve ahiret gününe inandık” derler."
+        "meal_diyanet": "İnsanlardan bazıları da vardır ki, inanmadıkları hâlde “Allah’a ve ahiret gününe inandık” derler.",
+        "arapca_kfgqpc": "‏‏‏ ‏‏‏‏ ‏‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏ ‏‏‏ ‏‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "ومن الناس من يقول آمنا بالله وباليوم الآخر وما هم بمؤمنين",
+        "arapca_yedek": "وَمِنَ النَّاسِ مَنْ يَقُولُ آمَنَّا بِاللَّهِ وَبِالْيَوْمِ الْآخِرِ وَمَا هُمْ بِمُؤْمِنِينَ"
       },
       "2_lafzi_ceviri": {
         "وَمِنَ": "Ve -den/dan (bazıları)",
@@ -306,7 +330,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "يُخَادِعُونَ اللَّهَ وَالَّذِينَ آمَنُوا وَمَا يَخْدَعُونَ إِلَّا أَنْفُسَهُمْ وَمَا يَشْعُرُونَ",
-        "meal_diyanet": "Onlar (kendi akıllarınca) Allah’ı ve inananları aldatmaya çalışırlar. Oysa sadece kendilerini aldatırlar da bunun farkına varmazlar."
+        "meal_diyanet": "Onlar (kendi akıllarınca) Allah’ı ve inananları aldatmaya çalışırlar. Oysa sadece kendilerini aldatırlar da bunun farkına varmazlar.",
+        "arapca_kfgqpc": "‏‏‏‏‏‏ ‏‏ ‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏ ‏‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "يخادعون الله والذين آمنوا وما يخدعون إلا أنفسهم وما يشعرون",
+        "arapca_yedek": "يُخَادِعُونَ اللَّهَ وَالَّذِينَ آمَنُوا وَمَا يَخْدَعُونَ إِلَّا أَنْفُسَهُمْ وَمَا يَشْعُرُونَ"
       },
       "2_lafzi_ceviri": {
         "يُخَادِعُونَ": "Aldatmaya çalışırlar",
@@ -343,7 +370,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "فِي قُلُوبِهِمْ مَرَضٌ فَزَادَهُمُ اللَّهُ مَرَضًا ۖ وَلَهُمْ عَذَابٌ أَلِيمٌ بِمَا كَانُوا يَكْذِبُونَ",
-        "meal_diyanet": "Kalplerinde hastalık vardır. Allah da onların hastalığını artırmıştır. Yalan söylemekte olduklarından dolayı onlara elem verici bir azap vardır."
+        "meal_diyanet": "Kalplerinde hastalık vardır. Allah da onların hastalığını artırmıştır. Yalan söylemekte olduklarından dolayı onlara elem verici bir azap vardır.",
+        "arapca_kfgqpc": "‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏‏ ‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏ ‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "في قلوبهم مرض فزادهم الله مرضا ولهم عذاب أليم بما كانوا يكذبون",
+        "arapca_yedek": "فِي قُلُوبِهِمْ مَرَضٌ فَزَادَهُمُ اللَّهُ مَرَضًا ۖ وَلَهُمْ عَذَابٌ أَلِيمٌ بِمَا كَانُوا يَكْذِبُونَ"
       },
       "2_lafzi_ceviri": {
         "فِي قُلُوبِهِمْ": "Kalplerinde (vardır)",
@@ -381,7 +411,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "وَإِذَا قِيلَ لَهُمْ لَا تُفْسِدُوا فِي الْأَرْضِ قَالُوا إِنَّمَا نَحْنُ مُصْلِحُونَ",
-        "meal_diyanet": "Onlara “Yeryüzünde fesat çıkarmayın (düzeni bozmayın)” denildiğinde, “Biz ancak ıslah edicileriz (düzelticileriz)” derler."
+        "meal_diyanet": "Onlara “Yeryüzünde fesat çıkarmayın (düzeni bozmayın)” denildiğinde, “Biz ancak ıslah edicileriz (düzelticileriz)” derler.",
+        "arapca_kfgqpc": "‏‏‏ ‏‏‏ ‏‏‏ ‏ ‏‏‏‏‏‏ ‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏ ‏‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "وإذا قيل لهم لا تفسدوا في الأرض قالوا إنما نحن مصلحون",
+        "arapca_yedek": "وَإِذَا قِيلَ لَهُمْ لَا تُفْسِدُوا فِي الْأَرْضِ قَالُوا إِنَّمَا نَحْنُ مُصْلِحُونَ"
       },
       "2_lafzi_ceviri": {
         "وَإِذَا": "Ve (ne zaman ki)",
@@ -419,7 +452,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "أَلَا إِنَّهُمْ هُمُ الْمُفْسِدُونَ وَلَٰكِنْ لَا يَشْعُرُونَ",
-        "meal_diyanet": "İyi bilin ki, asıl bozguncular (fesat çıkaranlar) onlardır, lakin şuurlarında değillerdir (bunun farkında değillerdir)."
+        "meal_diyanet": "İyi bilin ki, asıl bozguncular (fesat çıkaranlar) onlardır, lakin şuurlarında değillerdir (bunun farkında değillerdir).",
+        "arapca_kfgqpc": "‏‏ ‏‏‏‏ ‏‏ ‏‏‏‏‏‏‏‏ ‏‏‏‏ ‏ ‏‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "ألا إنهم هم المفسدون ولكن لا يشعرون",
+        "arapca_yedek": "أَلَا إِنَّهُمْ هُمُ الْمُفْسِدُونَ وَلَٰكِنْ لَا يَشْعُرُونَ"
       },
       "2_lafzi_ceviri": {
         "أَلَا": "Dikkat edin / İyi bilin ki",
@@ -455,7 +491,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "وَإِذَا قِيلَ لَهُمْ آمِنُوا كَمَا آمَنَ النَّاسُ قَالُوا أَنُؤْمِنُ كَمَا آمَنَ السُّفَهَاءُ ۗ أَلَا إِنَّهُمْ هُمُ السُّفَهَاءُ وَلَٰكِنْ لَا يَعْلَمُونَ",
-        "meal_diyanet": "Onlara, “İnsanların inandığı gibi siz de inanın” denildiğinde, “Biz hiç o beyinsizlerin (sefihlerin) inandığı gibi inanır mıyız?” derler. İyi bilin ki, asıl beyinsizler kendileridir, fakat bilmezler."
+        "meal_diyanet": "Onlara, “İnsanların inandığı gibi siz de inanın” denildiğinde, “Biz hiç o beyinsizlerin (sefihlerin) inandığı gibi inanır mıyız?” derler. İyi bilin ki, asıl beyinsizler kendileridir, fakat bilmezler.",
+        "arapca_kfgqpc": "‏‏‏ ‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏‏‏‏‏‏‏ ‏‏ ‏‏‏‏ ‏‏ ‏‏‏‏‏‏‏ ‏‏‏‏ ‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "وإذا قيل لهم آمنوا كما آمن الناس قالوا أنؤمن كما آمن السفهاء ألا إنهم هم السفهاء ولكن لا يعلمون",
+        "arapca_yedek": "وَإِذَا قِيلَ لَهُمْ آمِنُوا كَمَا آمَنَ النَّاسُ قَالُوا أَنُؤْمِنُ كَمَا آمَنَ السُّفَهَاءُ ۗ أَلَا إِنَّهُمْ هُمُ السُّفَهَاءُ وَلَٰكِنْ لَا يَعْلَمُونَ"
       },
       "2_lafzi_ceviri": {
         "وَإِذَا": "Ve (ne zaman ki)",
@@ -495,7 +534,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "وَإِذَا لَقُوا الَّذِينَ آمَنُوا قَالُوا آمَنَّا وَإِذَا خَلَوْا إِلَىٰ شَيَاطِينِهِمْ قَالُوا إِنَّا مَعَكُمْ إِنَّمَا نَحْنُ مُسْتَهْزِئُونَ",
-        "meal_diyanet": "İman edenlerle karşılaştıklarında “İnandık” derler. Kendi şeytanları (elebaşları) ile baş başa kaldıklarında ise, “Biz kesinlikle sizinleyiz, biz onlarla sadece alay ediyoruz” derler."
+        "meal_diyanet": "İman edenlerle karşılaştıklarında “İnandık” derler. Kendi şeytanları (elebaşları) ile baş başa kaldıklarında ise, “Biz kesinlikle sizinleyiz, biz onlarla sadece alay ediyoruz” derler.",
+        "arapca_kfgqpc": "‏‏‏ ‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏ ‏‏‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏‏‏ ‏‏ ‏‏‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "وإذا لقوا الذين آمنوا قالوا آمنا وإذا خلوا إلى شياطينهم قالوا إنا معكم إنما نحن مستهزئون",
+        "arapca_yedek": "وَإِذَا لَقُوا الَّذِينَ آمَنُوا قَالُوا آمَنَّا وَإِذَا خَلَوْا إِلَىٰ شَيَاطِينِهِمْ قَالُوا إِنَّا مَعَكُمْ إِنَّمَا نَحْنُ مُسْتَهْزِئُونَ"
       },
       "2_lafzi_ceviri": {
         "وَإِذَا لَقُوا": "Ve karşılaştıklarında",
@@ -534,7 +576,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "اللَّهُ يَسْتَهْزِئُ بِهِمْ وَيَمُدُّهُمْ فِي طُغْيَانِهِمْ يَعْمَهُونَ",
-        "meal_diyanet": "Gerçekte Allah onlarla alay eder (alaylarının cezasını verir); azgınlıkları içinde bocalayıp durmalarına mühlet verir."
+        "meal_diyanet": "Gerçekte Allah onlarla alay eder (alaylarının cezasını verir); azgınlıkları içinde bocalayıp durmalarına mühlet verir.",
+        "arapca_kfgqpc": "‏‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "الله يستهزئ بهم ويمدهم في طغيانهم يعمهون",
+        "arapca_yedek": "اللَّهُ يَسْتَهْزِئُ بِهِمْ وَيَمُدُّهُمْ فِي طُغْيَانِهِمْ يَعْمَهُونَ"
       },
       "2_lafzi_ceviri": {
         "اللَّهُ": "Allah",
@@ -570,7 +615,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "أُولَٰئِكَ الَّذِينَ اشْتَرَوُا الضَّلَالَةَ بِالْهُدَىٰ فَمَا رَبِحَتْ تِجَارَتُهُمْ وَمَا كَانُوا مُهْتَدِينَ",
-        "meal_diyanet": "İşte onlar, hidayete karşılık sapıklığı satın alanlardır. Fakat bu alışverişleri onlara kâr getirmemiş ve doğru yolu da bulamamışlardır."
+        "meal_diyanet": "İşte onlar, hidayete karşılık sapıklığı satın alanlardır. Fakat bu alışverişleri onlara kâr getirmemiş ve doğru yolu da bulamamışlardır.",
+        "arapca_kfgqpc": "‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "أولئك الذين اشتروا الضلالة بالهدى فما ربحت تجارتهم وما كانوا مهتدين",
+        "arapca_yedek": "أُولَٰئِكَ الَّذِينَ اشْتَرَوُا الضَّلَالَةَ بِالْهُدَىٰ فَمَا رَبِحَتْ تِجَارَتُهُمْ وَمَا كَانُوا مُهْتَدِينَ"
       },
       "2_lafzi_ceviri": {
         "أُولَٰئِكَ": "İşte onlar",
@@ -609,7 +657,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "مَثَلُهُمْ كَمَثَلِ الَّذِي اسْتَوْقَدَ نَارًا فَلَمَّا أَضَاءَتْ مَا حَوْلَهُ ذَهَبَ اللَّهُ بِنُورِهِمْ وَتَرَكَهُمْ فِي ظُلُمَاتٍ لَا يُبْصِرُونَ",
-        "meal_diyanet": "Onların durumu, (karanlık bir gecede) ateş yakan kimsenin durumuna benzer. O ateş etrafını aydınlattığı anda, Allah onların nurlarını giderir ve onları karanlıklar içinde bırakır; artık hiçbir şeyi göremezler."
+        "meal_diyanet": "Onların durumu, (karanlık bir gecede) ateş yakan kimsenin durumuna benzer. O ateş etrafını aydınlattığı anda, Allah onların nurlarını giderir ve onları karanlıklar içinde bırakır; artık hiçbir şeyi göremezler.",
+        "arapca_kfgqpc": "‏‏‏‏‏ ‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏ ‏‏‏‏ ‏‏‏ ‏‏ ‏‏‏‏‏‏‏ ‏‏‏‏‏‏ ‏ ‏‏‏‏ ‏ ‏‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "مثلهم كمثل الذي استوقد نارا فلما أضاءت ما حوله ذهب الله بنورهم وتركهم في ظلمات لا يبصرون",
+        "arapca_yedek": "مَثَلُهُمْ كَمَثَلِ الَّذِي اسْتَوْقَدَ نَارًا فَلَمَّا أَضَاءَتْ مَا حَوْلَهُ ذَهَبَ اللَّهُ بِنُورِهِمْ وَتَرَكَهُمْ فِي ظُلُمَاتٍ لَا يُبْصِرُونَ"
       },
       "2_lafzi_ceviri": {
         "مَثَلُهُمْ": "Onların misali / durumu",
@@ -652,7 +703,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "صُمٌّ بُكْمٌ عُمْيٌ فَهُمْ لَا يَرْجِعُونَ",
-        "meal_diyanet": "Onlar sağırdırlar, dilsizdirler, kördürler. Artık (hakka) dönmezler."
+        "meal_diyanet": "Onlar sağırdırlar, dilsizdirler, kördürler. Artık (hakka) dönmezler.",
+        "arapca_kfgqpc": "‏‏ ‏‏‏ ‏‏ ‏‏‏ ‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "صم بكم عمي فهم لا يرجعون",
+        "arapca_yedek": "صُمٌّ بُكْمٌ عُمْيٌ فَهُمْ لَا يَرْجِعُونَ"
       },
       "2_lafzi_ceviri": {
         "صُمٌّ": "Sağırdırlar",
@@ -687,7 +741,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "أَوْ كَصَيِّبٍ مِنَ السَّمَاءِ فِيهِ ظُلُمَاتٌ وَرَعْدٌ وَبَرْقٌ يَجْعَلُونَ أَصَابِعَهُمْ فِي آذَانِهِمْ مِنَ الصَّوَاعِقِ حَذَرَ الْمَوْتِ ۚ وَاللَّهُ مُحِيطٌ بِالْكَافِرِينَ",
-        "meal_diyanet": "Yahut onların durumu, gökten boşanan; içinde karanlıklar, gök gürültüsü ve şimşek(ler) bulunan bir sağanağa (tutulmuş kimselerin) hâli gibidir. Yıldırımlardan (korkarak) ölüm endişesiyle parmaklarını kulaklarına tıkarlar. Oysa Allah kâfirleri çepeçevre kuşatmıştır."
+        "meal_diyanet": "Yahut onların durumu, gökten boşanan; içinde karanlıklar, gök gürültüsü ve şimşek(ler) bulunan bir sağanağa (tutulmuş kimselerin) hâli gibidir. Yıldırımlardan (korkarak) ölüm endişesiyle parmaklarını kulaklarına tıkarlar. Oysa Allah kâfirleri çepeçevre kuşatmıştır.",
+        "arapca_kfgqpc": "‏‏ ‏‏‏‏ ‏‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏‏ ‏ ‏‏‏‏‏‏‏ ‏‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏‏ ‏‏‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "أو كصيب من السماء فيه ظلمات ورعد وبرق يجعلون أصابعهم في آذانهم من الصواعق حذر الموت والله محيط بالكافرين",
+        "arapca_yedek": "أَوْ كَصَيِّبٍ مِنَ السَّمَاءِ فِيهِ ظُلُمَاتٌ وَرَعْدٌ وَبَرْقٌ يَجْعَلُونَ أَصَابِعَهُمْ فِي آذَانِهِمْ مِنَ الصَّوَاعِقِ حَذَرَ الْمَوْتِ ۚ وَاللَّهُ مُحِيطٌ بِالْكَافِرِينَ"
       },
       "2_lafzi_ceviri": {
         "أَوْ": "Yahut / veya",
@@ -732,7 +789,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "يَكَادُ الْبَرْقُ يَخْطَفُ أَبْصَارَهُمْ ۖ كُلَّمَا أَضَاءَ لَهُمْ مَشَوْا فِيهِ وَإِذَا أَظْلَمَ عَلَيْهِمْ قَامُوا ۚ وَلَوْ شَاءَ اللَّهُ لَذَهَبَ بِسَمْعِهِمْ وَأَبْصَارِهِمْ ۚ إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
-        "meal_diyanet": "O şimşek neredeyse gözlerini (kamaştırıp) kör edecek. Onlar için (çevreyi) aydınlattıkça o ışıkta yürürler, üzerlerine karanlık çökünce de dikilip kalırlar. Allah dileseydi işitmelerini de görmelerini de tamamen giderirdi. Şüphesiz Allah, her şeye hakkıyla gücü yetendir."
+        "meal_diyanet": "O şimşek neredeyse gözlerini (kamaştırıp) kör edecek. Onlar için (çevreyi) aydınlattıkça o ışıkta yürürler, üzerlerine karanlık çökünce de dikilip kalırlar. Allah dileseydi işitmelerini de görmelerini de tamamen giderirdi. Şüphesiz Allah, her şeye hakkıyla gücü yetendir.",
+        "arapca_kfgqpc": "‏‏‏ ‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏ ‏‏‏ ‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏‏‏ ‏‏ ‏‏ ‏ ‏ ‏‏ ‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "يكاد البرق يخطف أبصارهم كلما أضاء لهم مشوا فيه وإذا أظلم عليهم قاموا ولو شاء الله لذهب بسمعهم وأبصارهم إن الله على كل شيء قدير",
+        "arapca_yedek": "يَكَادُ الْبَرْقُ يَخْطَفُ أَبْصَارَهُمْ ۖ كُلَّمَا أَضَاءَ لَهُمْ مَشَوْا فِيهِ وَإِذَا أَظْلَمَ عَلَيْهِمْ قَامُوا ۚ وَلَوْ شَاءَ اللَّهُ لَذَهَبَ بِسَمْعِهِمْ وَأَبْصَارِهِمْ ۚ إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ"
       },
       "2_lafzi_ceviri": {
         "يَكَادُ": "Neredeyse / az kalsın",
@@ -779,7 +839,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "يَا أَيُّهَا النَّاسُ اعْبُدُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ وَالَّذِينَ مِنْ قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
-        "meal_diyanet": "Ey insanlar! Sizi ve sizden öncekileri yaratan Rabbinize kulluk edin ki (azaptan) sakınıp korunasınız."
+        "meal_diyanet": "Ey insanlar! Sizi ve sizden öncekileri yaratan Rabbinize kulluk edin ki (azaptan) sakınıp korunasınız.",
+        "arapca_kfgqpc": "‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏ ‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏ ‏‏ ‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "ياأيها الناس اعبدوا ربكم الذي خلقكم والذين من قبلكم لعلكم تتقون",
+        "arapca_yedek": "يَا أَيُّهَا النَّاسُ اعْبُدُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ وَالَّذِينَ مِنْ قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ"
       },
       "2_lafzi_ceviri": {
         "يَا أَيُّهَا": "Ey",
@@ -819,7 +882,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "الَّذِي جَعَلَ لَكُمُ الْأَرْضَ فِرَاشًا وَالسَّمَاءَ بِنَاءً وَأَنْزَلَ مِنَ السَّمَاءِ مَاءً فَأَخْرَجَ بِهِ مِنَ الثَّمَرَاتِ رِزْقًا لَكُمْ ۖ فَلَا تَجْعَلُوا لِلَّهِ أَنْدَادًا وَأَنْتُمْ تَعْلَمُونَ",
-        "meal_diyanet": "O (Rab) ki yeryüzünü sizin için bir döşek, göğü de bir bina yaptı. Gökten su indirdi de onunla size rızık olarak çeşitli ürünler çıkardı. Öyleyse siz de bile bile Allah'a eşler (ortaklar) koşmayın."
+        "meal_diyanet": "O (Rab) ki yeryüzünü sizin için bir döşek, göğü de bir bina yaptı. Gökten su indirdi de onunla size rızık olarak çeşitli ürünler çıkardı. Öyleyse siz de bile bile Allah'a eşler (ortaklar) koşmayın.",
+        "arapca_kfgqpc": "‏‏‏ ‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏ ‏‏‏ ‏‏ ‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏ ‏‏ ‏‏‏‏‏ ‏ ‏‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "الذي جعل لكم الأرض فراشا والسماء بناء وأنزل من السماء ماء فأخرج به من الثمرات رزقا لكم فلا تجعلوا لله أندادا وأنتم تعلمون",
+        "arapca_yedek": "الَّذِي جَعَلَ لَكُمُ الْأَرْضَ فِرَاشًا وَالسَّمَاءَ بِنَاءً وَأَنْزَلَ مِنَ السَّمَاءِ مَاءً فَأَخْرَجَ بِهِ مِنَ الثَّمَرَاتِ رِزْقًا لَكُمْ ۖ فَلَا تَجْعَلُوا لِلَّهِ أَنْدَادًا وَأَنْتُمْ تَعْلَمُونَ"
       },
       "2_lafzi_ceviri": {
         "الَّذِي": "O ki",
@@ -866,7 +932,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "وَإِنْ كُنْتُمْ فِي رَيْبٍ مِمَّا نَزَّلْنَا عَلَىٰ عَبْدِنَا فَأْتُوا بِسُورَةٍ مِنْ مِثْلِهِ وَادْعُوا شُهَدَاءَكُمْ مِنْ دُونِ اللَّهِ إِنْ كُنْتُمْ صَادِقِينَ",
-        "meal_diyanet": "Eğer kulumuza (Muhammed'e) indirdiğimizden (Kur'an'dan) şüphe içindeyseniz, haydi onun gibi (onun benzeri) bir sûre getirin! Allah’tan başka güvendiklerinizi/şahitlerinizi de yardıma çağırın; eğer (iddianızda) sadık/doğru kimselerseniz!"
+        "meal_diyanet": "Eğer kulumuza (Muhammed'e) indirdiğimizden (Kur'an'dan) şüphe içindeyseniz, haydi onun gibi (onun benzeri) bir sûre getirin! Allah’tan başka güvendiklerinizi/şahitlerinizi de yardıma çağırın; eğer (iddianızda) sadık/doğru kimselerseniz!",
+        "arapca_kfgqpc": "‏‏ ‏‏‏‏ ‏ ‏‏‏ ‏‏‏ ‏‏‏‏ ‏ ‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏ ‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏‏ ‏‏ ‏‏‏ ‏‏ ‏‏ ‏‏‏‏ ‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "وإن كنتم في ريب مما نزلنا على عبدنا فأتوا بسورة من مثله وادعوا شهداءكم من دون الله إن كنتم صادقين",
+        "arapca_yedek": "وَإِنْ كُنْتُمْ فِي رَيْبٍ مِمَّا نَزَّلْنَا عَلَىٰ عَبْدِنَا فَأْتُوا بِسُورَةٍ مِنْ مِثْلِهِ وَادْعُوا شُهَدَاءَكُمْ مِنْ دُونِ اللَّهِ إِنْ كُنْتُمْ صَادِقِينَ"
       },
       "2_lafzi_ceviri": {
         "وَإِنْ كُنْتُمْ": "Ve eğer siz iseniz",
@@ -909,7 +978,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "فَإِنْ لَمْ تَفْعَلُوا وَلَنْ تَفْعَلُوا فَاتَّقُوا النَّارَ الَّتِي وَقُودُهَا النَّاسُ وَالْحِجَارَةُ ۖ أُعِدَّتْ لِلْكَافِرِينَ",
-        "meal_diyanet": "Bunu yapamazsanız -ki hiçbir zaman yapamayacaksınız- o hâlde yakıtı insanlar ve taşlar olan, kâfirler için hazırlanmış o ateşten sakının."
+        "meal_diyanet": "Bunu yapamazsanız -ki hiçbir zaman yapamayacaksınız- o hâlde yakıtı insanlar ve taşlar olan, kâfirler için hazırlanmış o ateşten sakının.",
+        "arapca_kfgqpc": "‏‏‏ ‏‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "فإن لم تفعلوا ولن تفعلوا فاتقوا النار التي وقودها الناس والحجارة أعدت للكافرين",
+        "arapca_yedek": "فَإِنْ لَمْ تَفْعَلُوا وَلَنْ تَفْعَلُوا فَاتَّقُوا النَّارَ الَّتِي وَقُودُهَا النَّاسُ وَالْحِجَارَةُ ۖ أُعِدَّتْ لِلْكَافِرِينَ"
       },
       "2_lafzi_ceviri": {
         "فَإِنْ": "Eğer",
@@ -950,7 +1022,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "وَبَشِّرِ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ أَنَّ لَهُمْ جَنَّاتٍ تَجْرِي مِنْ تَحْتِهَا الْأَنْهَارُ ۖ كُلَّمَا رُزِقُوا مِنْهَا مِنْ ثَمَرَةٍ رِزْقًا ۙ قَالُوا هَٰذَا الَّذِي رُزِقْنَا مِنْ قَبْلُ ۖ وَأُتُوا بِهِ مُتَشَابِهًا ۖ وَلَهُمْ فِيهَا أَزْوَاجٌ مُطَهَّرَةٌ ۖ وَهُمْ فِيهَا خَالِدُونَ",
-        "meal_diyanet": "İman edip salih ameller işleyenleri müjdele! Onlar için altından ırmaklar akan cennetler vardır. Kendilerine oradan rızık olarak bir meyve her sunulduğunda, 'Bu, daha önce de bize rızık olarak verilen şeydir' derler. Oysa bu onlara (dünyadakilere) benzer olarak verilmiştir. Orada onlar için tertemiz eşler vardır ve onlar orada ebedî kalacaklardır."
+        "meal_diyanet": "İman edip salih ameller işleyenleri müjdele! Onlar için altından ırmaklar akan cennetler vardır. Kendilerine oradan rızık olarak bir meyve her sunulduğunda, 'Bu, daha önce de bize rızık olarak verilen şeydir' derler. Oysa bu onlara (dünyadakilere) benzer olarak verilmiştir. Orada onlar için tertemiz eşler vardır ve onlar orada ebedî kalacaklardır.",
+        "arapca_kfgqpc": "‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏ ‏‏‏ ‏‏‏ ‏‏‏ ‏‏ ‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏ ‏‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "وبشر الذين آمنوا وعملوا الصالحات أن لهم جنات تجري من تحتها الأنهار كلما رزقوا منها من ثمرة رزقا قالوا هذا الذي رزقنا من قبل وأتوا به متشابها ولهم فيها أزواج مطهرة وهم فيها خالدون",
+        "arapca_yedek": "وَبَشِّرِ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ أَنَّ لَهُمْ جَنَّاتٍ تَجْرِي مِنْ تَحْتِهَا الْأَنْهَارُ ۖ كُلَّمَا رُزِقُوا مِنْهَا مِنْ ثَمَرَةٍ رِزْقًا ۙ قَالُوا هَٰذَا الَّذِي رُزِقْنَا مِنْ قَبْلُ ۖ وَأُتُوا بِهِ مُتَشَابِهًا ۖ وَلَهُمْ فِيهَا أَزْوَاجٌ مُطَهَّرَةٌ ۖ وَهُمْ فِيهَا خَالِدُونَ"
       },
       "2_lafzi_ceviri": {
         "وَبَشِّرِ": "Ve müjdele",
@@ -1002,7 +1077,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "إِنَّ اللَّهَ لَا يَسْتَحْيِي أَنْ يَضْرِبَ مَثَلًا مَا بَعُوضَةً فَمَا فَوْقَهَا ۚ فَأَمَّا الَّذِينَ آمَنُوا فَيَعْلَمُونَ أَنَّهُ الْحَقُّ مِنْ رَبِّهِمْ ۖ وَأَمَّا الَّذِينَ كَفَرُوا فَيَقُولُونَ مَاذَا أَرَادَ اللَّهُ بِهَٰذَا مَثَلًا ۘ يُضِلُّ بِهِ كَثِيرًا وَيَهْدِي بِهِ كَثِيرًا ۚ وَمَا يُضِلُّ بِهِ إِلَّا الْفَاسِقِينَ",
-        "meal_diyanet": "Şüphesiz Allah, bir sivrisineği, hatta onun da ötesinde/üstünde olan bir şeyi misal getirmekten çekinmez. İman edenler, bunun Rablerinden gelen bir gerçek olduğunu bilirler. İnkâr edenler ise, 'Allah bu misalle neyi kastetti?' derler. Allah o misalle birçoğunu saptırır, birçoğunu da doğru yola iletir. Fakat O, bununla sadece fâsıkları saptırır."
+        "meal_diyanet": "Şüphesiz Allah, bir sivrisineği, hatta onun da ötesinde/üstünde olan bir şeyi misal getirmekten çekinmez. İman edenler, bunun Rablerinden gelen bir gerçek olduğunu bilirler. İnkâr edenler ise, 'Allah bu misalle neyi kastetti?' derler. Allah o misalle birçoğunu saptırır, birçoğunu da doğru yola iletir. Fakat O, bununla sadece fâsıkları saptırır.",
+        "arapca_kfgqpc": "‏‏‏ ‏‏ ‏ ‏‏‏‏‏ ‏‏ ‏‏‏‏ ‏‏‏ ‏‏ ‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏‏ ‏‏‏ ‏‏‏ ‏‏ ‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏ ‏‏ ‏‏‏‏ ‏‏‏‏ ‏‏‏ ‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏‏ ‏‏‏ ‏‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "إن الله لا يستحيي أن يضرب مثلا ما بعوضة فما فوقها فأما الذين آمنوا فيعلمون أنه الحق من ربهم وأما الذين كفروا فيقولون ماذا أراد الله بهذا مثلا يضل به كثيرا ويهدي به كثيرا وما يضل به إلا الفاسقين",
+        "arapca_yedek": "إِنَّ اللَّهَ لَا يَسْتَحْيِي أَنْ يَضْرِبَ مَثَلًا مَا بَعُوضَةً فَمَا فَوْقَهَا ۚ فَأَمَّا الَّذِينَ آمَنُوا فَيَعْلَمُونَ أَنَّهُ الْحَقُّ مِنْ رَبِّهِمْ ۖ وَأَمَّا الَّذِينَ كَفَرُوا فَيَقُولُونَ مَاذَا أَرَادَ اللَّهُ بِهَٰذَا مَثَلًا ۘ يُضِلُّ بِهِ كَثِيرًا وَيَهْدِي بِهِ كَثِيرًا ۚ وَمَا يُضِلُّ بِهِ إِلَّا الْفَاسِقِينَ"
       },
       "2_lafzi_ceviri": {
         "إِنَّ اللَّهَ": "Şüphesiz Allah",
@@ -1050,7 +1128,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "الَّذِينَ يَنْقُضُونَ عَهْدَ اللَّهِ مِنْ بَعْدِ مِيثَاقِهِ وَيَقْطَعُونَ مَا أَمَرَ اللَّهُ بِهِ أَنْ يُوصَلَ وَيُفْسِدُونَ فِي الْأَرْضِ ۚ أُولَٰئِكَ هُمُ الْخَاسِرُونَ",
-        "meal_diyanet": "Onlar (o fâsıklar ki), Allah'a kesin söz verdikten sonra sözlerini bozarlar, Allah'ın birleştirilmesini emrettiği şeyi (bağları) keserler ve yeryüzünde bozgunculuk çıkarırlar. İşte asıl ziyana uğrayanlar onlardır."
+        "meal_diyanet": "Onlar (o fâsıklar ki), Allah'a kesin söz verdikten sonra sözlerini bozarlar, Allah'ın birleştirilmesini emrettiği şeyi (bağları) keserler ve yeryüzünde bozgunculuk çıkarırlar. İşte asıl ziyana uğrayanlar onlardır.",
+        "arapca_kfgqpc": "‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏ ‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏‏ ‏‏ ‏‏‏ ‏‏ ‏‏‏ ‏‏ ‏‏‏‏ ‏‏‏‏‏‏‏ ‏ ‏‏‏‏‏ ‏‏‏‏‏ ‏‏ ‏‏‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "الذين ينقضون عهد الله من بعد ميثاقه ويقطعون ما أمر الله به أن يوصل ويفسدون في الأرض أولئك هم الخاسرون",
+        "arapca_yedek": "الَّذِينَ يَنْقُضُونَ عَهْدَ اللَّهِ مِنْ بَعْدِ مِيثَاقِهِ وَيَقْطَعُونَ مَا أَمَرَ اللَّهُ بِهِ أَنْ يُوصَلَ وَيُفْسِدُونَ فِي الْأَرْضِ ۚ أُولَٰئِكَ هُمُ الْخَاسِرُونَ"
       },
       "2_lafzi_ceviri": {
         "الَّذِينَ": "O kimseler ki",
@@ -1093,7 +1174,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "كَيْفَ تَكْفُرُونَ بِاللَّهِ وَكُنْتُمْ أَمْوَاتًا فَأَحْيَاكُمْ ۖ ثُمَّ يُمِيتُكُمْ ثُمَّ يُحْيِيكُمْ ثُمَّ إِلَيْهِ تُرْجَعُونَ",
-        "meal_diyanet": "Siz cansız (ölü) iken size can veren Allah'ı nasıl inkar edersiniz? Sonra sizi öldürecek, sonra tekrar diriltecek ve en sonunda O'na döndürüleceksiniz."
+        "meal_diyanet": "Siz cansız (ölü) iken size can veren Allah'ı nasıl inkar edersiniz? Sonra sizi öldürecek, sonra tekrar diriltecek ve en sonunda O'na döndürüleceksiniz.",
+        "arapca_kfgqpc": "‏‏‏ ‏‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏‏‏ ‏‏ ‏‏‏‏‏‏ ‏‏ ‏‏‏‏‏ ‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "كيف تكفرون بالله وكنتم أمواتا فأحياكم ثم يميتكم ثم يحييكم ثم إليه ترجعون",
+        "arapca_yedek": "كَيْفَ تَكْفُرُونَ بِاللَّهِ وَكُنْتُمْ أَمْوَاتًا فَأَحْيَاكُمْ ۖ ثُمَّ يُمِيتُكُمْ ثُمَّ يُحْيِيكُمْ ثُمَّ إِلَيْهِ تُرْجَعُونَ"
       },
       "2_lafzi_ceviri": {
         "كَيْفَ": "Nasıl",
@@ -1134,7 +1218,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "هُوَ الَّذِي خَلَقَ لَكُمْ مَا فِي الْأَرْضِ جَمِيعًا ثُمَّ اسْتَوَىٰ إِلَى السَّمَاءِ فَسَوَّاهُنَّ سَبْعَ سَمَاوَاتٍ ۚ وَهُوَ بِكُلِّ شَيْءٍ عَلِيمٌ",
-        "meal_diyanet": "O (Allah) ki, yeryüzünde olanların hepsini sizin için yarattı. Sonra (iradesi) göğe yöneldi ve onları yedi gök olarak düzenledi. O, her şeyi hakkıyla bilendir."
+        "meal_diyanet": "O (Allah) ki, yeryüzünde olanların hepsini sizin için yarattı. Sonra (iradesi) göğe yöneldi ve onları yedi gök olarak düzenledi. O, her şeyi hakkıyla bilendir.",
+        "arapca_kfgqpc": "‏‏ ‏‏‏ ‏‏‏ ‏‏‏ ‏‏ ‏ ‏‏‏‏ ‏‏‏‏ ‏‏ ‏‏‏‏‏ ‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏ ‏‏‏ ‏‏ ‏‏ ‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "هو الذي خلق لكم ما في الأرض جميعا ثم استوى إلى السماء فسواهن سبع سموات وهو بكل شيء عليم",
+        "arapca_yedek": "هُوَ الَّذِي خَلَقَ لَكُمْ مَا فِي الْأَرْضِ جَمِيعًا ثُمَّ اسْتَوَىٰ إِلَى السَّمَاءِ فَسَوَّاهُنَّ سَبْعَ سَمَاوَاتٍ ۚ وَهُوَ بِكُلِّ شَيْءٍ عَلِيمٌ"
       },
       "2_lafzi_ceviri": {
         "هُوَ الَّذِي": "O'dur ki",
@@ -1177,7 +1264,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "وَإِذْ قَالَ رَبُّكَ لِلْمَلَائِكَةِ إِنِّي جَاعِلٌ فِي الْأَرْضِ خَلِيفَةً ۖ قَالُوا أَتَجْعَلُ فِيهَا مَنْ يُفْسِدُ فِيهَا وَيَسْفِكُ الدِّمَاءَ وَنَحْنُ نُسَبِّحُ بِحَمْدِكَ وَنُقَدِّسُ لَكَ ۖ قَالَ إِنِّي أَعْلَمُ مَا لَا تَعْلَمُونَ",
-        "meal_diyanet": "Hani Rabbin meleklere, 'Ben yeryüzünde bir halife yaratacağım' demişti. Onlar, 'Orada bozgunculuk yapacak, kan dökecek birini mi yaratacaksın? Oysa biz sana hamdederek daima seni tesbih ve takdis ediyoruz' demişlerdi. (Allah da) 'Şüphesiz ben sizin bilmediklerinizi bilirim' buyurdu."
+        "meal_diyanet": "Hani Rabbin meleklere, 'Ben yeryüzünde bir halife yaratacağım' demişti. Onlar, 'Orada bozgunculuk yapacak, kan dökecek birini mi yaratacaksın? Oysa biz sana hamdederek daima seni tesbih ve takdis ediyoruz' demişlerdi. (Allah da) 'Şüphesiz ben sizin bilmediklerinizi bilirim' buyurdu.",
+        "arapca_kfgqpc": "‏‏ ‏‏‏ ‏‏‏ ‏‏‏‏‏‏‏ ‏‏ ‏‏‏‏ ‏ ‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏ ‏‏ ‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏‏ ‏‏‏ ‏‏ ‏‏‏‏ ‏‏ ‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "وإذ قال ربك للملائكة إني جاعل في الأرض خليفة قالوا أتجعل فيها من يفسد فيها ويسفك الدماء ونحن نسبح بحمدك ونقدس لك قال إني أعلم ما لا تعلمون",
+        "arapca_yedek": "وَإِذْ قَالَ رَبُّكَ لِلْمَلَائِكَةِ إِنِّي جَاعِلٌ فِي الْأَرْضِ خَلِيفَةً ۖ قَالُوا أَتَجْعَلُ فِيهَا مَنْ يُفْسِدُ فِيهَا وَيَسْفِكُ الدِّمَاءَ وَنَحْنُ نُسَبِّحُ بِحَمْدِكَ وَنُقَدِّسُ لَكَ ۖ قَالَ إِنِّي أَعْلَمُ مَا لَا تَعْلَمُونَ"
       },
       "2_lafzi_ceviri": {
         "وَإِذْ": "Ve hani (o vakit)",
@@ -1224,7 +1314,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "وَعَلَّمَ آدَمَ الْأَسْمَاءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى الْمَلَائِكَةِ فَقَالَ أَنْبِئُونِي بِأَسْمَاءِ هَٰؤُلَاءِ إِنْ كُنْتُمْ صَادِقِينَ",
-        "meal_diyanet": "Allah, Âdem’e bütün isimleri (eşyanın hakikatini ve kavramları) öğretti. Sonra onları meleklere göstererek, 'Eğer (insanın yaratılmaması gerektiği iddianızda) doğru söyleyenler iseniz, haydi şunların isimlerini bana bildirin' dedi."
+        "meal_diyanet": "Allah, Âdem’e bütün isimleri (eşyanın hakikatini ve kavramları) öğretti. Sonra onları meleklere göstererek, 'Eğer (insanın yaratılmaması gerektiği iddianızda) doğru söyleyenler iseniz, haydi şunların isimlerini bana bildirin' dedi.",
+        "arapca_kfgqpc": "‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏ ‏‏‏‏‏ ‏ ‏‏‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏ ‏‏ ‏‏‏‏ ‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "وعلم آدم الأسماء كلها ثم عرضهم على الملائكة فقال أنبئوني بأسماء هؤلاء إن كنتم صادقين",
+        "arapca_yedek": "وَعَلَّمَ آدَمَ الْأَسْمَاءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى الْمَلَائِكَةِ فَقَالَ أَنْبِئُونِي بِأَسْمَاءِ هَٰؤُلَاءِ إِنْ كُنْتُمْ صَادِقِينَ"
       },
       "2_lafzi_ceviri": {
         "وَعَلَّمَ": "Ve öğretti",
@@ -1267,7 +1360,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "قَالُوا سُبْحَانَكَ لَا عِلْمَ لَنَا إِلَّا مَا عَلَّمْتَنَا ۖ إِنَّكَ أَنْتَ الْعَلِيمُ الْحَكِيمُ",
-        "meal_diyanet": "(Melekler) dediler ki: 'Seni her türlü noksanlıktan tenzih ederiz. Senin bize öğrettiğinden başka hiçbir bilgimiz yoktur. Şüphesiz her şeyi hakkıyla bilen, her işi hikmetle yapan sensin.'"
+        "meal_diyanet": "(Melekler) dediler ki: 'Seni her türlü noksanlıktan tenzih ederiz. Senin bize öğrettiğinden başka hiçbir bilgimiz yoktur. Şüphesiz her şeyi hakkıyla bilen, her işi hikmetle yapan sensin.'",
+        "arapca_kfgqpc": "‏‏‏‏‏ ‏‏‏‏‏ ‏ ‏‏‏ ‏‏ ‏‏ ‏‏ ‏‏‏‏‏‏‏ ‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "قالوا سبحانك لا علم لنا إلا ما علمتنا إنك أنت العليم الحكيم",
+        "arapca_yedek": "قَالُوا سُبْحَانَكَ لَا عِلْمَ لَنَا إِلَّا مَا عَلَّمْتَنَا ۖ إِنَّكَ أَنْتَ الْعَلِيمُ الْحَكِيمُ"
       },
       "2_lafzi_ceviri": {
         "قَالُوا": "Dediler ki",
@@ -1306,7 +1402,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "قَالَ يَا آدَمُ أَنْبِئْهُمْ بِأَسْمَائِهِمْ ۖ فَلَمَّا أَنْبَأَهُمْ بِأَسْمَائِهِمْ قَالَ أَلَمْ أَقُلْ لَكُمْ إِنِّي أَعْلَمُ غَيْبَ السَّمَاوَاتِ وَالْأَرْضِ وَأَعْلَمُ مَا تُبْدُونَ وَمَا كُنْتُمْ تَكْتُمُونَ",
-        "meal_diyanet": "(Allah) dedi ki: 'Ey Âdem, onların isimlerini (kavramları ve eşyanın hakikatini) onlara bildir.' Âdem isimleri onlara bildirince, Allah: 'Ben size göklerin ve yerin gaybını (gizlini) bilirim; ayrıca sizin açıkladıklarınızı da, gizlemekte olduklarınızı da bilirim dememiş miydim?' buyurdu."
+        "meal_diyanet": "(Allah) dedi ki: 'Ey Âdem, onların isimlerini (kavramları ve eşyanın hakikatini) onlara bildir.' Âdem isimleri onlara bildirince, Allah: 'Ben size göklerin ve yerin gaybını (gizlini) bilirim; ayrıca sizin açıkladıklarınızı da, gizlemekte olduklarınızı da bilirim dememiş miydim?' buyurdu.",
+        "arapca_kfgqpc": "‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏‏‏ ‏‏‏ ‏‏‏ ‏‏‏ ‏‏‏ ‏‏ ‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏ ‏‏ ‏‏‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "قال ياآدم أنبئهم بأسمائهم فلما أنبأهم بأسمائهم قال ألم أقل لكم إني أعلم غيب السموات والأرض وأعلم ما تبدون وما كنتم تكتمون",
+        "arapca_yedek": "قَالَ يَا آدَمُ أَنْبِئْهُمْ بِأَسْمَائِهِمْ ۖ فَلَمَّا أَنْبَأَهُمْ بِأَسْمَائِهِمْ قَالَ أَلَمْ أَقُلْ لَكُمْ إِنِّي أَعْلَمُ غَيْبَ السَّمَاوَاتِ وَالْأَرْضِ وَأَعْلَمُ مَا تُبْدُونَ وَمَا كُنْتُمْ تَكْتُمُونَ"
       },
       "2_lafzi_ceviri": {
         "قَالَ": "(Allah) dedi ki",
@@ -1350,7 +1449,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "وَإِذْ قُلْنَا لِلْمَلَائِكَةِ اسْجُدُوا لِآدَمَ فَسَجَدُوا إِلَّا إِبْلِيسَ أَبَىٰ وَاسْتَكْبَرَ وَكَانَ مِنَ الْكَافِرِينَ",
-        "meal_diyanet": "Hani meleklere, 'Âdem için saygıyla eğilin (secde edin)' demiştik de İblis hariç hepsi secde etmişlerdi. O ise yüz çevirip (diretti), kibirlendi ve (böylece) kâfirlerden oldu."
+        "meal_diyanet": "Hani meleklere, 'Âdem için saygıyla eğilin (secde edin)' demiştik de İblis hariç hepsi secde etmişlerdi. O ise yüz çevirip (diretti), kibirlendi ve (böylece) kâfirlerden oldu.",
+        "arapca_kfgqpc": "‏‏ ‏‏‏‏ ‏‏‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏‏ ‏‏‏‏‏ ‏‏ ‏‏‏‏‏‏‏ ‏‏‏ ‏‏ ‏‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "وإذ قلنا للملائكة اسجدوا لآدم فسجدوا إلا إبليس أبى واستكبر وكان من الكافرين",
+        "arapca_yedek": "وَإِذْ قُلْنَا لِلْمَلَائِكَةِ اسْجُدُوا لِآدَمَ فَسَجَدُوا إِلَّا إِبْلِيسَ أَبَىٰ وَاسْتَكْبَرَ وَكَانَ مِنَ الْكَافِرِينَ"
       },
       "2_lafzi_ceviri": {
         "وَإِذْ قُلْنَا": "Ve hani (o vakit) biz demiştik",
@@ -1391,7 +1493,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "وَقُلْنَا يَا آدَمُ اسْكُنْ أَنْتَ وَزَوْجُكَ الْجَنَّةَ وَكُلَا مِنْهَا رَغَدًا حَيْثُ شِئْتُمَا وَلَا تَقْرَبَا هَٰذِهِ الشَّجَرَةَ فَتَكُونَا مِنَ الظَّالِمِينَ",
-        "meal_diyanet": "Dedik ki: 'Ey Âdem! Sen ve eşin cennete yerleşin. Orada dilediğiniz gibi bol bol yiyin, ama şu ağaca yaklaşmayın, yoksa zalimlerden olursunuz.'"
+        "meal_diyanet": "Dedik ki: 'Ey Âdem! Sen ve eşin cennete yerleşin. Orada dilediğiniz gibi bol bol yiyin, ama şu ağaca yaklaşmayın, yoksa zalimlerden olursunuz.'",
+        "arapca_kfgqpc": "‏‏‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏‏ ‏‏‏‏ ‏‏ ‏‏‏‏ ‏‏‏‏ ‏‏‏ ‏‏‏‏‏ ‏‏ ‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "وقلنا ياآدم اسكن أنت وزوجك الجنة وكلا منها رغدا حيث شئتما ولا تقربا هذه الشجرة فتكونا من الظالمين",
+        "arapca_yedek": "وَقُلْنَا يَا آدَمُ اسْكُنْ أَنْتَ وَزَوْجُكَ الْجَنَّةَ وَكُلَا مِنْهَا رَغَدًا حَيْثُ شِئْتُمَا وَلَا تَقْرَبَا هَٰذِهِ الشَّجَرَةَ فَتَكُونَا مِنَ الظَّالِمِينَ"
       },
       "2_lafzi_ceviri": {
         "وَقُلْنَا": "Ve biz dedik ki",
@@ -1435,7 +1540,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "فَأَزَلَّهُمَا الشَّيْطَانُ عَنْهَا فَأَخْرَجَهُمَا مِمَّا كَانَا فِيهِ ۖ وَقُلْنَا اهْبِطُوا بَعْضُكُمْ لِبَعْضٍ عَدُوٌّ ۖ وَلَكُمْ فِي الْأَرْضِ مُسْتَقَرٌّ وَمَتَاعٌ إِلَىٰ حِينٍ",
-        "meal_diyanet": "Derken şeytan onların ayaklarını oradan kaydırdı ve onları içinde bulundukları o nimet yurdundan çıkardı. (Biz de) 'Birbirinize düşman olarak inin! Sizin için yeryüzünde bir süreye kadar yerleşme (barınma) ve faydalanma vardır' dedik."
+        "meal_diyanet": "Derken şeytan onların ayaklarını oradan kaydırdı ve onları içinde bulundukları o nimet yurdundan çıkardı. (Biz de) 'Birbirinize düşman olarak inin! Sizin için yeryüzünde bir süreye kadar yerleşme (barınma) ve faydalanma vardır' dedik.",
+        "arapca_kfgqpc": "‏‏‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏‏‏‏ ‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏‏‏ ‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏ ‏‏ ‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "فأزلهما الشيطان عنها فأخرجهما مما كانا فيه وقلنا اهبطوا بعضكم لبعض عدو ولكم في الأرض مستقر ومتاع إلى حين",
+        "arapca_yedek": "فَأَزَلَّهُمَا الشَّيْطَانُ عَنْهَا فَأَخْرَجَهُمَا مِمَّا كَانَا فِيهِ ۖ وَقُلْنَا اهْبِطُوا بَعْضُكُمْ لِبَعْضٍ عَدُوٌّ ۖ وَلَكُمْ فِي الْأَرْضِ مُسْتَقَرٌّ وَمَتَاعٌ إِلَىٰ حِينٍ"
       },
       "2_lafzi_ceviri": {
         "فَأَزَلَّهُمَا": "Bunun üzerine ikisinin de ayağını kaydırdı",
@@ -1480,7 +1588,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "فَتَلَقَّىٰ آدَمُ مِنْ رَبِّهِ كَلِمَاتٍ فَتَابَ عَلَيْهِ ۚ إِنَّهُ هُوَ التَّوَّابُ الرَّحِيمُ",
-        "meal_diyanet": "Derken Âdem, Rabbinden birtakım kelimeler aldı (ve onlarla tövbe etti); O da (Adem'in) tövbesini kabul etti. Şüphesiz O, tövbeyi çok kabul eden, çok merhamet edendir."
+        "meal_diyanet": "Derken Âdem, Rabbinden birtakım kelimeler aldı (ve onlarla tövbe etti); O da (Adem'in) tövbesini kabul etti. Şüphesiz O, tövbeyi çok kabul eden, çok merhamet edendir.",
+        "arapca_kfgqpc": "‏‏‏‏ ‏‏‏‏ ‏‏ ‏‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏ ‏‏ ‏‏‏‏‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "فتلقى آدم من ربه كلمات فتاب عليه إنه هو التواب الرحيم",
+        "arapca_yedek": "فَتَلَقَّىٰ آدَمُ مِنْ رَبِّهِ كَلِمَاتٍ فَتَابَ عَلَيْهِ ۚ إِنَّهُ هُوَ التَّوَّابُ الرَّحِيمُ"
       },
       "2_lafzi_ceviri": {
         "فَتَلَقَّىٰ": "Bunun üzerine aldı / karşılayıp kavradı",
@@ -1519,7 +1630,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "قُلْنَا اهْبِطُوا مِنْهَا جَمِيعًا ۖ فَإِمَّا يَأْتِيَنَّكُمْ مِنِّي هُدًى فَمَنْ تَبِعَ هُدَايَ فَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
-        "meal_diyanet": "Dedik ki: 'Hepiniz oradan inin. Artık benden size bir hidayet (rehber) geldiğinde, kim benim hidayetime uyarsa onlara hiçbir korku yoktur ve onlar üzülmeyeceklerdir.'"
+        "meal_diyanet": "Dedik ki: 'Hepiniz oradan inin. Artık benden size bir hidayet (rehber) geldiğinde, kim benim hidayetime uyarsa onlara hiçbir korku yoktur ve onlar üzülmeyeceklerdir.'",
+        "arapca_kfgqpc": "‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏‏‏ ‏‏ ‏‏‏ ‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏ ‏‏‏ ‏‏‏‏‏ ‏‏ ‏‏ ‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "قلنا اهبطوا منها جميعا فإما يأتينكم مني هدى فمن تبع هداي فلا خوف عليهم ولا هم يحزنون",
+        "arapca_yedek": "قُلْنَا اهْبِطُوا مِنْهَا جَمِيعًا ۖ فَإِمَّا يَأْتِيَنَّكُمْ مِنِّي هُدًى فَمَنْ تَبِعَ هُدَايَ فَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ"
       },
       "2_lafzi_ceviri": {
         "قُلْنَا": "Dedik ki",
@@ -1563,7 +1677,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "وَالَّذِينَ كَفَرُوا وَكَذَّبُوا بِآيَاتِنَا أُولَٰئِكَ أَصْحَابُ النَّارِ ۖ هُمْ فِيهَا خَالِدُونَ",
-        "meal_diyanet": "İnkâr edip âyetlerimizi yalanlayanlar ise; işte onlar ateş ehlidirler (cehennemliktirler) ve onlar orada ebedî kalacaklardır."
+        "meal_diyanet": "İnkâr edip âyetlerimizi yalanlayanlar ise; işte onlar ateş ehlidirler (cehennemliktirler) ve onlar orada ebedî kalacaklardır.",
+        "arapca_kfgqpc": "‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏ ‏‏‏‏ ‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "والذين كفروا وكذبوا بآياتنا أولئك أصحاب النار هم فيها خالدون",
+        "arapca_yedek": "وَالَّذِينَ كَفَرُوا وَكَذَّبُوا بِآيَاتِنَا أُولَٰئِكَ أَصْحَابُ النَّارِ ۖ هُمْ فِيهَا خَالِدُونَ"
       },
       "2_lafzi_ceviri": {
         "وَالَّذِينَ": "Ve o kimseler ki",
@@ -1602,7 +1719,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "يَا بَنِي إِسْرَائِيلَ اذْكُرُوا نِعْمَتِيَ الَّتِي أَنْعَمْتُ عَلَيْكُمْ وَأَوْفُوا بِعَهْدِي أُوفِ بِعَهْدِكُمْ وَإِيَّايَ فَارْهَبُونِ",
-        "meal_diyanet": "Ey İsrailoğulları! Size verdiğim nimetimi hatırlayın. Bana verdiğiniz sözü (ahdi) yerine getirin ki ben de size verdiğim sözü yerine getireyim. Ve sadece benden korkun."
+        "meal_diyanet": "Ey İsrailoğulları! Size verdiğim nimetimi hatırlayın. Bana verdiğiniz sözü (ahdi) yerine getirin ki ben de size verdiğim sözü yerine getireyim. Ve sadece benden korkun.",
+        "arapca_kfgqpc": "‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏‏ ‏‏‏‏ ‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "يابني إسرائيل اذكروا نعمتي التي أنعمت عليكم وأوفوا بعهدي أوف بعهدكم وإياي فارهبون",
+        "arapca_yedek": "يَا بَنِي إِسْرَائِيلَ اذْكُرُوا نِعْمَتِيَ الَّتِي أَنْعَمْتُ عَلَيْكُمْ وَأَوْفُوا بِعَهْدِي أُوفِ بِعَهْدِكُمْ وَإِيَّايَ فَارْهَبُونِ"
       },
       "2_lafzi_ceviri": {
         "يَا بَنِي إِسْرَائِيلَ": "Ey İsrailoğulları",
@@ -1644,7 +1764,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "وَآمِنُوا بِمَا أَنْزَلْتُ مُصَدِّقًا لِمَا مَعَكُمْ وَلَا تَكُونُوا أَوَّلَ كَافِرٍ بِهِ ۖ وَلَا تَشْتَرُوا بِآيَاتِي ثَمَنًا قَلِيلًا وَإِيَّايَ فَاتَّقُونِ",
-        "meal_diyanet": "Elinizdekini (Tevrat’ı) tasdik edici olarak indirdiğim (Kur’an)’a iman edin. Onu inkar edenlerin ilki siz olmayın. Benim âyetlerimi az bir fiyata (dünyalık menfaate) satmayın. Ve yalnız benden sakının."
+        "meal_diyanet": "Elinizdekini (Tevrat’ı) tasdik edici olarak indirdiğim (Kur’an)’a iman edin. Onu inkar edenlerin ilki siz olmayın. Benim âyetlerimi az bir fiyata (dünyalık menfaate) satmayın. Ve yalnız benden sakının.",
+        "arapca_kfgqpc": "‏‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏ ‏‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "وآمنوا بما أنزلت مصدقا لما معكم ولا تكونوا أول كافر به ولا تشتروا بآياتي ثمنا قليلا وإياي فاتقون",
+        "arapca_yedek": "وَآمِنُوا بِمَا أَنْزَلْتُ مُصَدِّقًا لِمَا مَعَكُمْ وَلَا تَكُونُوا أَوَّلَ كَافِرٍ بِهِ ۖ وَلَا تَشْتَرُوا بِآيَاتِي ثَمَنًا قَلِيلًا وَإِيَّايَ فَاتَّقُونِ"
       },
       "2_lafzi_ceviri": {
         "وَآمِنُوا": "Ve iman edin",
@@ -1688,7 +1811,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "وَلَا تَلْبِسُوا الْحَقَّ بِالْبَاطِلِ وَتَكْتُمُوا الْحَقَّ وَأَنْتُمْ تَعْلَمُونَ",
-        "meal_diyanet": "Hakkı (gerçeği) batılla (yalan ve yanlışla) karıştırmayın ve bile bile hakkı gizlemeyin."
+        "meal_diyanet": "Hakkı (gerçeği) batılla (yalan ve yanlışla) karıştırmayın ve bile bile hakkı gizlemeyin.",
+        "arapca_kfgqpc": "‏‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "ولا تلبسوا الحق بالباطل وتكتموا الحق وأنتم تعلمون",
+        "arapca_yedek": "وَلَا تَلْبِسُوا الْحَقَّ بِالْبَاطِلِ وَتَكْتُمُوا الْحَقَّ وَأَنْتُمْ تَعْلَمُونَ"
       },
       "2_lafzi_ceviri": {
         "وَلَا تَلْبِسُوا": "Ve karıştırmayın / örtmeyin",
@@ -1724,7 +1850,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ وَارْكَعُوا مَعَ الرَّاكِعِينَ",
-        "meal_diyanet": "Namazı dosdoğru kılın, zekâtı verin ve rükû edenlerle birlikte siz de rükû edin."
+        "meal_diyanet": "Namazı dosdoğru kılın, zekâtı verin ve rükû edenlerle birlikte siz de rükû edin.",
+        "arapca_kfgqpc": "‏‏‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏‏ ‏‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "وأقيموا الصلاة وآتوا الزكاة واركعوا مع الراكعين",
+        "arapca_yedek": "وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ وَارْكَعُوا مَعَ الرَّاكِعِينَ"
       },
       "2_lafzi_ceviri": {
         "وَأَقِيمُوا": "Ve ikame edin (dosdoğru ayakta tutun)",
@@ -1761,7 +1890,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "أَتَأْمُرُونَ النَّاسَ بِالْبِرِّ وَتَنْسَوْنَ أَنْفُسَكُمْ وَأَنْتُمْ تَتْلُونَ الْكِتَابَ ۚ أَفَلَا تَعْقِلُونَ",
-        "meal_diyanet": "Siz insanlara iyiliği emredip kendinizi unutuyor musunuz? Halbuki kitabı (Tevrat'ı) da okuyup duruyorsunuz. Hiç aklınızı çalıştırmıyor musunuz?"
+        "meal_diyanet": "Siz insanlara iyiliği emredip kendinizi unutuyor musunuz? Halbuki kitabı (Tevrat'ı) da okuyup duruyorsunuz. Hiç aklınızı çalıştırmıyor musunuz?",
+        "arapca_kfgqpc": "‏‏‏‏‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "أتأمرون الناس بالبر وتنسون أنفسكم وأنتم تتلون الكتاب أفلا تعقلون",
+        "arapca_yedek": "أَتَأْمُرُونَ النَّاسَ بِالْبِرِّ وَتَنْسَوْنَ أَنْفُسَكُمْ وَأَنْتُمْ تَتْلُونَ الْكِتَابَ ۚ أَفَلَا تَعْقِلُونَ"
       },
       "2_lafzi_ceviri": {
         "أَتَأْمُرُونَ": "Emrediyor musunuz?",
@@ -1801,7 +1933,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ۚ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى الْخَاشِعِينَ",
-        "meal_diyanet": "Sabır ve namaz ile (Allah'tan) yardım isteyin. Şüphesiz bu, (Allah'a) derinden saygı duyanlardan (huşû sahiplerinden) başkasına ağır ve zor gelir."
+        "meal_diyanet": "Sabır ve namaz ile (Allah'tan) yardım isteyin. Şüphesiz bu, (Allah'a) derinden saygı duyanlardan (huşû sahiplerinden) başkasına ağır ve zor gelir.",
+        "arapca_kfgqpc": "‏‏‏‏‏‏‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏‏ ‏‏ ‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "واستعينوا بالصبر والصلاة وإنها لكبيرة إلا على الخاشعين",
+        "arapca_yedek": "وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ۚ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى الْخَاشِعِينَ"
       },
       "2_lafzi_ceviri": {
         "وَاسْتَعِينُوا": "Ve yardım isteyin (destek talep edin)",
@@ -1838,7 +1973,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "الَّذِينَ يَظُنُّونَ أَنَّهُمْ مُلَاقُو رَبِّهِمْ وَأَنَّهُمْ إِلَيْهِ رَاجِعُونَ",
-        "meal_diyanet": "Onlar (o huşû sahipleri), Rablerine kavuşacaklarını ve muhakkak O'na döneceklerini kesin olarak bilen kimselerdir."
+        "meal_diyanet": "Onlar (o huşû sahipleri), Rablerine kavuşacaklarını ve muhakkak O'na döneceklerini kesin olarak bilen kimselerdir.",
+        "arapca_kfgqpc": "‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏ ‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "الذين يظنون أنهم ملاقو ربهم وأنهم إليه راجعون",
+        "arapca_yedek": "الَّذِينَ يَظُنُّونَ أَنَّهُمْ مُلَاقُو رَبِّهِمْ وَأَنَّهُمْ إِلَيْهِ رَاجِعُونَ"
       },
       "2_lafzi_ceviri": {
         "الَّذِينَ": "O kimseler ki",
@@ -1876,7 +2014,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "يَا بَنِي إِسْرَائِيلَ اذْكُرُوا نِعْمَتِيَ الَّتِي أَنْعَمْتُ عَلَيْكُمْ وَأَنِّي فَضَّلْتُكُمْ عَلَى الْعَالَمِينَ",
-        "meal_diyanet": "Ey İsrailoğulları! Size verdiğim nimetimi ve (bir zamanlar) sizi cümle âleme üstün kıldığımı hatırlayın."
+        "meal_diyanet": "Ey İsrailoğulları! Size verdiğim nimetimi ve (bir zamanlar) sizi cümle âleme üstün kıldığımı hatırlayın.",
+        "arapca_kfgqpc": "‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏‏‏ ‏‏‏‏ ‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏ ‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "يابني إسرائيل اذكروا نعمتي التي أنعمت عليكم وأني فضلتكم على العالمين",
+        "arapca_yedek": "يَا بَنِي إِسْرَائِيلَ اذْكُرُوا نِعْمَتِيَ الَّتِي أَنْعَمْتُ عَلَيْكُمْ وَأَنِّي فَضَّلْتُكُمْ عَلَى الْعَالَمِينَ"
       },
       "2_lafzi_ceviri": {
         "يَا بَنِي إِسْرَائِيلَ": "Ey İsrailoğulları",
@@ -1915,7 +2056,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "وَاتَّقُوا يَوْمًا لَا تَجْزِي نَفْسٌ عَنْ نَفْسٍ شَيْئًا وَلَا يُقْبَلُ مِنْهَا شَفَاعَةٌ وَلَا يُؤْخَذُ مِنْهَا عَدْلٌ وَلَا هُمْ يُنْصَرُونَ",
-        "meal_diyanet": "Öyle bir günden sakının ki, o gün hiç kimse bir başkası adına bir şey ödeyemez (kimse kimsenin cezasını çekemez), hiç kimsenin şefaati kabul edilmez, hiç kimseden fidye alınmaz ve onlara hiçbir yardım da edilmez."
+        "meal_diyanet": "Öyle bir günden sakının ki, o gün hiç kimse bir başkası adına bir şey ödeyemez (kimse kimsenin cezasını çekemez), hiç kimsenin şefaati kabul edilmez, hiç kimseden fidye alınmaz ve onlara hiçbir yardım da edilmez.",
+        "arapca_kfgqpc": "‏‏‏‏‏‏ ‏‏‏‏ ‏ ‏‏‏ ‏‏‏ ‏‏ ‏‏‏ ‏‏‏ ‏‏ ‏‏‏‏ ‏‏‏‏ ‏‏‏‏ ‏‏ ‏‏‏‏ ‏‏‏‏ ‏‏‏ ‏‏ ‏‏ ‏‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "واتقوا يوما لا تجزي نفس عن نفس شيئا ولا يقبل منها شفاعة ولا يؤخذ منها عدل ولا هم ينصرون",
+        "arapca_yedek": "وَاتَّقُوا يَوْمًا لَا تَجْزِي نَفْسٌ عَنْ نَفْسٍ شَيْئًا وَلَا يُقْبَلُ مِنْهَا شَفَاعَةٌ وَلَا يُؤْخَذُ مِنْهَا عَدْلٌ وَلَا هُمْ يُنْصَرُونَ"
       },
       "2_lafzi_ceviri": {
         "وَاتَّقُوا يَوْمًا": "Ve bir günden sakının ki",
@@ -1957,7 +2101,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "وَإِذْ نَجَّيْنَاكُمْ مِنْ آلِ فِرْعَوْنَ يَسُومُونَكُمْ سُوءَ الْعَذَابِ يُذَبِّحُونَ أَبْنَاءَكُمْ وَيَسْتَحْيُونَ نِسَاءَكُمْ ۚ وَفِي ذَٰلِكُمْ بَلَاءٌ مِنْ رَبِّكُمْ عَظِيمٌ",
-        "meal_diyanet": "Hani, sizi azabın en kötüsüne uğratan, (yeni doğan) erkek çocuklarınızı boğazlayıp kadınlarınızı (kızlarınızı) sağ bırakan Firavun hanedanından sizi kurtarmıştık. Bunda Rabbinizden size büyük bir imtihan vardı."
+        "meal_diyanet": "Hani, sizi azabın en kötüsüne uğratan, (yeni doğan) erkek çocuklarınızı boğazlayıp kadınlarınızı (kızlarınızı) sağ bırakan Firavun hanedanından sizi kurtarmıştık. Bunda Rabbinizden size büyük bir imtihan vardı.",
+        "arapca_kfgqpc": "‏‏ ‏‏‏‏‏ ‏‏ ‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏‏‏ ‏‏‏‏‏‏‏‏ ‏‏‏‏‏‏‏ ‏‏ ‏‏‏‏ ‏‏‏ ‏‏ ‏‏‏‏ ‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "وإذ نجيناكم من آل فرعون يسومونكم سوء العذاب يذبحون أبناءكم ويستحيون نساءكم وفي ذلكم بلاء من ربكم عظيم",
+        "arapca_yedek": "وَإِذْ نَجَّيْنَاكُمْ مِنْ آلِ فِرْعَوْنَ يَسُومُونَكُمْ سُوءَ الْعَذَابِ يُذَبِّحُونَ أَبْنَاءَكُمْ وَيَسْتَحْيُونَ نِسَاءَكُمْ ۚ وَفِي ذَٰلِكُمْ بَلَاءٌ مِنْ رَبِّكُمْ عَظِيمٌ"
       },
       "2_lafzi_ceviri": {
         "وَإِذْ": "Ve hani",
@@ -2000,7 +2147,10 @@
     "analiz_modeli": {
       "1_orijinal_metin_ve_meal": {
         "arapca": "وَإِذْ فَرَقْنَا بِكُمُ الْبَحْرَ فَأَنْجَيْنَاكُمْ وَأَغْرَقْنَا آلَ فِرْعَوْنَ وَأَنْتُمْ تَنْظُرُونَ",
-        "meal_diyanet": "Hani sizin için denizi yarmış, sizi kurtarmış ve gözlerinizin önünde (siz bakıp dururken) Firavun ailesini (denizde) boğmuştuk."
+        "meal_diyanet": "Hani sizin için denizi yarmış, sizi kurtarmış ve gözlerinizin önünde (siz bakıp dururken) Firavun ailesini (denizde) boğmuştuk.",
+        "arapca_kfgqpc": "‏‏ ‏‏‏‏‏ ‏‏‏ ‏‏‏‏ ‏‏‏‏‏‏‏ ‏‏‏‏‏‏‏ ‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏ ‏‏‏‏‏‏‏ ‏",
+        "arapca_kfgqpc_emlaey": "وإذ فرقنا بكم البحر فأنجيناكم وأغرقنا آل فرعون وأنتم تنظرون",
+        "arapca_yedek": "وَإِذْ فَرَقْنَا بِكُمُ الْبَحْرَ فَأَنْجَيْنَاكُمْ وَأَغْرَقْنَا آلَ فِرْعَوْنَ وَأَنْتُمْ تَنْظُرُونَ"
       },
       "2_lafzi_ceviri": {
         "وَإِذْ": "Ve hani (o vakit)",
